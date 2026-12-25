@@ -1,0 +1,193 @@
+{
+  "schema_version": 1,
+  "id": "ayaka-bluebell-fine",
+  "name": "神里绫华·花时来信｜细分版",
+  "version": "1.0.0",
+  "description": "55 个中文聊天场景，277 张透明 GIF，适配按分类随机抽图。",
+  "tags": [
+    "private",
+    "custom",
+    "vtuber",
+    "ayaka",
+    "genshin",
+    "EmoteLab",
+    "中文"
+  ],
+  "icon": "previews/icon.png",
+  "previews": [
+    "previews/cover.png"
+  ],
+  "categories": {
+    "greet": {
+      "description": "问候冒泡。上线、打招呼、签到或探头问有没有人。"
+    },
+    "notice": {
+      "description": "互动提醒。消息通知、直播间互动提示或提醒大家注意。"
+    },
+    "idle": {
+      "description": "日常接话。轻松接话、指认聊天对象或等对方继续讲。"
+    },
+    "like": {
+      "description": "真诚肯定。赞同、鼓掌夸奖或给出高分，限正面评价。"
+    },
+    "happy": {
+      "description": "开心欢笑。分享笑点、好消息或庆祝胜利，避免对方失意时用。"
+    },
+    "birthday": {
+      "description": "生日祝福。明确祝生日快乐或送生日蛋糕。"
+    },
+    "gift": {
+      "description": "礼物惊喜。送出礼盒、拆礼物或给对方准备惊喜。"
+    },
+    "newyear": {
+      "description": "跨年祝福。仅限迎接或祝贺2027年，画面有年份。"
+    },
+    "easter": {
+      "description": "复活彩蛋。仅限复活节或寻找彩蛋。"
+    },
+    "halloween": {
+      "description": "万圣南瓜。仅限万圣节、南瓜灯或不给糖就捣蛋。"
+    },
+    "shy": {
+      "description": "脸红害羞。自己被夸、被调侃后不好意思或害羞。"
+    },
+    "love": {
+      "description": "心动示爱。主动表白、比心、送花或回应爱意。"
+    },
+    "cuddle": {
+      "description": "撒娇贴贴。亲密熟人间蹭蹭、抱抱、捏脸或撒娇求贴贴。"
+    },
+    "pat": {
+      "description": "摸头安慰。温柔安抚对方的委屈、疲惫或挫折，摸摸头顺顺毛。"
+    },
+    "cheer": {
+      "description": "加油应援。给对方打气、为比赛或演出打call。"
+    },
+    "wish": {
+      "description": "祈愿期待。许愿、求好运、眼巴巴等结果或撒娇拜托对方。"
+    },
+    "sad": {
+      "description": "委屈难过。回复者自己受伤、伤心想哭或表达遗憾。"
+    },
+    "sick": {
+      "description": "身体不适。自己感冒、发烧、生病或请病假。"
+    },
+    "sleep": {
+      "description": "困倦晚安。准备睡觉、犯困或互道晚安。"
+    },
+    "angry": {
+      "description": "拍桌抗议。明确生气、催说法或拍桌表示不满。"
+    },
+    "bonk": {
+      "description": "轻轻打闹。熟人互逗时假装咬一口、敲头、捶打或丢拖鞋。"
+    },
+    "menace": {
+      "description": "黑化斗图。仅限熟人明确玩夸张亮武器、黑化警告的梗，真实冲突禁用。"
+    },
+    "stop": {
+      "description": "拒绝叫停。表示不同意、拒绝或让某个动作停下。"
+    },
+    "mute": {
+      "description": "安静禁言。熟人玩笑中要求闭麦、嘘或暂时禁言。"
+    },
+    "sigh": {
+      "description": "紧张冒汗。自己尴尬冒汗、害怕、心虚或被吓得发抖。"
+    },
+    "dislike": {
+      "description": "反向差评。明确给零分、点踩或反讽差评，避免真诚夸奖时使用。"
+    },
+    "fool": {
+      "description": "翻车自嘲。只用于拿自己出糗、犯傻、废柴开玩笑，避免指责对方。"
+    },
+    "jail": {
+      "description": "坐牢受困。自嘲被困住、游戏坐牢或喊放我出去。"
+    },
+    "fine": {
+      "description": "强装镇定。自己遭遇混乱却嘴硬说没事的着火梗，避开真实灾情和安慰场景。"
+    },
+    "surprised": {
+      "description": "突然震惊。遇到意外反转、被突然砸中或吓一跳。"
+    },
+    "confused": {
+      "description": "疑惑发懵。没听懂对方、被绕晕或想问什么意思。"
+    },
+    "cpu": {
+      "description": "大脑加载。自己脑子卡住、缓冲中或程序无响应，表示等一下。"
+    },
+    "chill": {
+      "description": "悠闲放空。喝茶、吹风或裹毯子享受清闲时光。"
+    },
+    "eat": {
+      "description": "吃喝补给。干饭、吃零食、喝饮料或补充能量。"
+    },
+    "see": {
+      "description": "吃瓜围观。前排围观八卦、搬小板凳等后续。"
+    },
+    "capture": {
+      "description": "抓拍留证。截图记录、拍照或保存名场面。"
+    },
+    "givemoney": {
+      "description": "豪气买单。回复者愿意花钱、请客、打赏或买买买。"
+    },
+    "poor": {
+      "description": "钱包空空。自己没钱、预算不够、吃土或付不起。"
+    },
+    "askmoney": {
+      "description": "讨要投喂。玩笑讨钱、求打赏或求对方投喂一点米。"
+    },
+    "redpacket": {
+      "description": "红包互动。明确聊收发红包、抢红包或恭喜发财。"
+    },
+    "work": {
+      "description": "工作学习。正常读写、做笔记、打字或处理工作。"
+    },
+    "overtime": {
+      "description": "打工崩溃。自己赶工、加班疲惫、生气敲键盘或吐槽班味。"
+    },
+    "slack": {
+      "description": "带薪蹲坑。仅用于上厕所摸鱼、带薪如厕的玩笑。"
+    },
+    "art": {
+      "description": "手工创作。正在画图、改稿、裁剪或做手工。"
+    },
+    "clean": {
+      "description": "打扫卫生。扫地、清理房间或大扫除。"
+    },
+    "think": {
+      "description": "思考点子。正在琢磨思路、发现问题或想到办法。"
+    },
+    "magic": {
+      "description": "施法炼丹。玩魔法、搅锅、神秘配方或炼丹梗。"
+    },
+    "explain": {
+      "description": "一本正经。轻松语境下摆出老师架势讲道理、划重点或科普。"
+    },
+    "cool": {
+      "description": "潇洒出场。自信登场、潇洒出发或耍帅秀操作。"
+    },
+    "music": {
+      "description": "音乐唱跳。听歌、唱歌、跳舞或跟着节奏嗨。"
+    },
+    "game": {
+      "description": "游戏开团。开黑、按键启动、组队出击或直播串门。"
+    },
+    "play": {
+      "description": "调皮整活。熟人间吐舌、眨眼、恶作剧或接无厘头抽象梗。"
+    },
+    "reply": {
+      "description": "收到领命。明确接下任务、确认收到安排或敬礼致意。"
+    },
+    "drained": {
+      "description": "精力耗尽。自嘲累趴、没电、需要充电或缓口气。"
+    },
+    "smell": {
+      "description": "掩鼻嫌弃。吐槽臭味、捂鼻子或喷清新剂的梗。"
+    }
+  },
+  "extensions": {
+    "semantic": {
+      "version": 1,
+      "file": "semantic_metadata.json"
+    }
+  }
+}

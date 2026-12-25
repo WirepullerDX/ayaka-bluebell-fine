@@ -1,0 +1,4020 @@
+{
+  "schema_version": "2.0",
+  "pack_id": "ayaka-bluebell-fine",
+  "images": {
+    "9a84c1ee9c75c661b87fce20c130b4238b1c36d3ad28e0e596f008dd30fa54e6": {
+      "entry_id": "9a84c1ee9c75c661b87fce20c130b4238b1c36d3ad28e0e596f008dd30fa54e6",
+      "content_sha256": "de785c168e3acaef88623a44026418f4f5924a0a65ea0a81dda6d2abe8f8dffe",
+      "relative_path": "memes/greet/008-来了来了.gif",
+      "category": "greet",
+      "caption": "绫华的「到达」表情，用来表达「来了来了」（问候冒泡）。",
+      "caption_status": "done",
+      "tags": [
+        "问候冒泡",
+        "来了来了",
+        "到达"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "af8068a8ddf66c105cfff6f2cc4254237676aba9462b8fefd52f2aa528f647e1": {
+      "entry_id": "af8068a8ddf66c105cfff6f2cc4254237676aba9462b8fefd52f2aa528f647e1",
+      "content_sha256": "e2e7f9082c9edcc42dc5f2010f45f0f8cfe98a1a336513b872d498e23df572ee",
+      "relative_path": "memes/greet/117-大家早呀.gif",
+      "category": "greet",
+      "caption": "绫华的「打招呼」表情，用来表达「大家早呀」（问候冒泡）。",
+      "caption_status": "done",
+      "tags": [
+        "问候冒泡",
+        "大家早呀",
+        "打招呼"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "dea42682f44a6fb59a1b3dda19eee89512f7ac1cfd65b7911a6da1e9793a22b9": {
+      "entry_id": "dea42682f44a6fb59a1b3dda19eee89512f7ac1cfd65b7911a6da1e9793a22b9",
+      "content_sha256": "2734478a4046110c2acf72fad53194af30e2e4c6e16a6a5e11041e89be38d739",
+      "relative_path": "memes/greet/118-好久不见.gif",
+      "category": "greet",
+      "caption": "绫华的「打招呼」表情，用来表达「好久不见」（问候冒泡）。",
+      "caption_status": "done",
+      "tags": [
+        "问候冒泡",
+        "好久不见",
+        "打招呼"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "d8d57a9d29d03cfeb60ae411084fde1ac24055ad569eac328384ef92971f5ceb": {
+      "entry_id": "d8d57a9d29d03cfeb60ae411084fde1ac24055ad569eac328384ef92971f5ceb",
+      "content_sha256": "f3ed4b01de00007d2d07d9b260ec106d1e29359874adcc30dde3ce697a9679ac",
+      "relative_path": "memes/greet/142-探头冒个泡.gif",
+      "category": "greet",
+      "caption": "绫华的「冒泡」表情，用来表达「探头冒个泡」（问候冒泡）。",
+      "caption_status": "done",
+      "tags": [
+        "问候冒泡",
+        "探头冒个泡"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "258f77d3bc66f3aa189578c83fe77ebb633a61f1cc0304c38917c74c7c5fe042": {
+      "entry_id": "258f77d3bc66f3aa189578c83fe77ebb633a61f1cc0304c38917c74c7c5fe042",
+      "content_sha256": "eadb540a9fbda9b2d926ac99cd773c1b76589d8345d9b7e28969d8a53f6d7ae1",
+      "relative_path": "memes/greet/143-有人在吗.gif",
+      "category": "greet",
+      "caption": "绫华的「冒泡」表情，用来表达「有人在吗」（问候冒泡）。",
+      "caption_status": "done",
+      "tags": [
+        "问候冒泡",
+        "有人在吗"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "39f0e94cf0881979766d2f6984937e9a5e8a1fb2a2ab50fa89ec652ae7e5714e": {
+      "entry_id": "39f0e94cf0881979766d2f6984937e9a5e8a1fb2a2ab50fa89ec652ae7e5714e",
+      "content_sha256": "7d87c78443de23d36c7dc6b4d4e24f4cd32b19ad552192b707839b3d51641ccf",
+      "relative_path": "memes/notice/002-你有一条新消息.gif",
+      "category": "notice",
+      "caption": "绫华的「通知·自定义」表情，用来表达「你有一条新消息」（互动提醒）。",
+      "caption_status": "done",
+      "tags": [
+        "互动提醒",
+        "你有一条新消息",
+        "通知·自定义"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "be8293a015816fb7643f79fb5b4f38e1790f5fd72fa693a2353b7107b848768d": {
+      "entry_id": "be8293a015816fb7643f79fb5b4f38e1790f5fd72fa693a2353b7107b848768d",
+      "content_sha256": "48501efed871b8e840edf5652fdad7dcfe1fbb45a9e6a3dafe92e670247237b6",
+      "relative_path": "memes/notice/013-上课铃响了.gif",
+      "category": "notice",
+      "caption": "绫华的「摇铃」表情，用来表达「上课铃响了」（互动提醒）。",
+      "caption_status": "done",
+      "tags": [
+        "互动提醒",
+        "上课铃响了",
+        "摇铃"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "97c8938e0b75099dc867e9183d230b70fd133e25ccfb0dd96517b0d985a1a819": {
+      "entry_id": "97c8938e0b75099dc867e9183d230b70fd133e25ccfb0dd96517b0d985a1a819",
+      "content_sha256": "e1b953b5a03300f2381336f1fc9c674dbd56f1cd1938daca70e37de2fe4c654e",
+      "relative_path": "memes/notice/148-全体注意听我说.gif",
+      "category": "notice",
+      "caption": "绫华的「扩音器」表情，用来表达「全体注意听我说」（互动提醒）。",
+      "caption_status": "done",
+      "tags": [
+        "互动提醒",
+        "全体注意听我说",
+        "扩音器"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "1fc1605336e3b4111c5009b96ccc26605bfe32dd291cbed001acfcf9c4288a2f": {
+      "entry_id": "1fc1605336e3b4111c5009b96ccc26605bfe32dd291cbed001acfcf9c4288a2f",
+      "content_sha256": "f4413df4f292e99cf2e3b99de435b359bbea233f30674784d975d56982c6ee5b",
+      "relative_path": "memes/notice/001-感谢投喂小钻石.gif",
+      "category": "notice",
+      "caption": "绫华的「通知·提示 Bits」表情，用来表达「感谢投喂小钻石」（互动提醒）。",
+      "caption_status": "done",
+      "tags": [
+        "互动提醒",
+        "感谢投喂小钻石",
+        "通知·提示 Bits"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "30ddf6a3e680ad498f61536dfd30447eb58102c74a2c47c11d65a683709ce38b": {
+      "entry_id": "30ddf6a3e680ad498f61536dfd30447eb58102c74a2c47c11d65a683709ce38b",
+      "content_sha256": "ce57a7b210a421d791720faa1a5f4cbc75930da00d8e41a4a09ab9bcfc41246e",
+      "relative_path": "memes/notice/003-投币成功.gif",
+      "category": "notice",
+      "caption": "绫华的「通知·提示 硬币」表情，用来表达「投币成功」（互动提醒）。",
+      "caption_status": "done",
+      "tags": [
+        "互动提醒",
+        "投币成功",
+        "通知·提示 硬币"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "108a4c496485ca270fe054a51c54b1215bf6575e00b3a27ecd2fabb14c9d2a98": {
+      "entry_id": "108a4c496485ca270fe054a51c54b1215bf6575e00b3a27ecd2fabb14c9d2a98",
+      "content_sha256": "e025468b74a616d4b1158116f6721164395ad6b7a8122fa9321b9c84070832fe",
+      "relative_path": "memes/notice/004-收到小心心.gif",
+      "category": "notice",
+      "caption": "绫华的「通知·提示 爱心·喜欢」表情，用来表达「收到小心心」（互动提醒）。",
+      "caption_status": "done",
+      "tags": [
+        "互动提醒",
+        "收到小心心",
+        "通知·提示 爱心·喜欢"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "631bfa32b3b8c0c69f18c0d373205be259153e7ea45bd14ba9d4b4000f1cfbba": {
+      "entry_id": "631bfa32b3b8c0c69f18c0d373205be259153e7ea45bd14ba9d4b4000f1cfbba",
+      "content_sha256": "8da12bb86c0fd0bddab817a5ce93afa90b5d31c973ceb960928f970fdf6b7abd",
+      "relative_path": "memes/notice/005-有人给你点赞啦.gif",
+      "category": "notice",
+      "caption": "绫华的「通知·提示 点赞」表情，用来表达「有人给你点赞啦」（互动提醒）。",
+      "caption_status": "done",
+      "tags": [
+        "互动提醒",
+        "有人给你点赞啦",
+        "通知·提示 点赞"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "92ccf35e77e2c7f64750ac0d90829ced3d9b030bc845f29aafc4bef125beacbe": {
+      "entry_id": "92ccf35e77e2c7f64750ac0d90829ced3d9b030bc845f29aafc4bef125beacbe",
+      "content_sha256": "90af0975caa9779628a99463cf3bbb906f6df222a2ffcd5812d1780ce11ea9ca",
+      "relative_path": "memes/notice/006-先收藏再说.gif",
+      "category": "notice",
+      "caption": "绫华的「通知·提示 星星·收藏」表情，用来表达「先收藏再说」（互动提醒）。",
+      "caption_status": "done",
+      "tags": [
+        "互动提醒",
+        "先收藏再说",
+        "通知·提示 星星·收藏"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "2cf23098db2524e31aaad52ec0869460261a8e54768c87e76d3e3fb786a0abd0": {
+      "entry_id": "2cf23098db2524e31aaad52ec0869460261a8e54768c87e76d3e3fb786a0abd0",
+      "content_sha256": "d451c49247c3f3d9adc5d6007b2a3698bd86d619a09fabf91588d6a258b97c6c",
+      "relative_path": "memes/idle/020-眨眨眼听着呢.gif",
+      "category": "idle",
+      "caption": "绫华的「眨眼」表情，用来表达「眨眨眼听着呢」（日常接话）。",
+      "caption_status": "done",
+      "tags": [
+        "日常接话",
+        "眨眨眼听着呢",
+        "眨眼"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "1af290f738878941a7d9e25da61b3b4e96d60b92d37fc3566d8ce899d5bf9fb9": {
+      "entry_id": "1af290f738878941a7d9e25da61b3b4e96d60b92d37fc3566d8ce899d5bf9fb9",
+      "content_sha256": "9467ddd95592f27deec82f097bac4a19cfbc07812297a0db5bbe49b7794d49ec",
+      "relative_path": "memes/idle/059-窝着聊两句.gif",
+      "category": "idle",
+      "caption": "绫华的「舒适（茶·咖啡杯 说话）」表情，用来表达「窝着聊两句」（日常接话）。",
+      "caption_status": "done",
+      "tags": [
+        "日常接话",
+        "窝着聊两句",
+        "舒适（茶·咖啡杯 说话）"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "002091c2937266a743a7ed1ddf98e83f89a3c2e80604790cbccf4dea2c57620f": {
+      "entry_id": "002091c2937266a743a7ed1ddf98e83f89a3c2e80604790cbccf4dea2c57620f",
+      "content_sha256": "422b89c62e694cc561aef60fbbbcb293f5a3c1bf680f5d85d3288cfa1a424c65",
+      "relative_path": "memes/idle/064-捧杯慢慢聊.gif",
+      "category": "idle",
+      "caption": "绫华的「舒适（马克杯 说话）」表情，用来表达「捧杯慢慢聊」（日常接话）。",
+      "caption_status": "done",
+      "tags": [
+        "日常接话",
+        "捧杯慢慢聊",
+        "舒适（马克杯 说话）"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "c9de22c76559e36edd77abe4373f325aa8747db8a98f6b87647e8fb9dd91affe": {
+      "entry_id": "c9de22c76559e36edd77abe4373f325aa8747db8a98f6b87647e8fb9dd91affe",
+      "content_sha256": "5088f8b99da45aac8dc4421d432ee08df88acc41284a43d8002a953cc22b4c5c",
+      "relative_path": "memes/idle/172-我在呢.gif",
+      "category": "idle",
+      "caption": "绫华的「PNGTuber 闲置」表情，用来表达「我在呢」（日常接话）。",
+      "caption_status": "done",
+      "tags": [
+        "日常接话",
+        "我在呢",
+        "PNGTuber 闲置"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "44d372e025eb428615524876bc5f0ab2f6926b7574e3eef0f70ec130f44425c8": {
+      "entry_id": "44d372e025eb428615524876bc5f0ab2f6926b7574e3eef0f70ec130f44425c8",
+      "content_sha256": "1924f5a5ba76071b7f282c194d62454f19154d30d63e2e00149a9ab92261ecdb",
+      "relative_path": "memes/idle/173-然后呢.gif",
+      "category": "idle",
+      "caption": "绫华的「PNGTuber 闲置」表情，用来表达「然后呢」（日常接话）。",
+      "caption_status": "done",
+      "tags": [
+        "日常接话",
+        "然后呢",
+        "PNGTuber 闲置"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "25439b550766946381e7db74906321d772a953f0fe1cc68280cc34c928b1df28": {
+      "entry_id": "25439b550766946381e7db74906321d772a953f0fe1cc68280cc34c928b1df28",
+      "content_sha256": "16f6e5c57def0615f7482f0a6f65b5f6bfbc18afdfacb64a32cc7ffa59c2620b",
+      "relative_path": "memes/idle/175-我来说两句.gif",
+      "category": "idle",
+      "caption": "绫华的「PNGTuber 说话」表情，用来表达「我来说两句」（日常接话）。",
+      "caption_status": "done",
+      "tags": [
+        "日常接话",
+        "我来说两句",
+        "PNGTuber 说话"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "4a4e0cfecdbbc410aa8c102bd3e3b9ad9344f4e67530b0a7dcac95fc75a4209f": {
+      "entry_id": "4a4e0cfecdbbc410aa8c102bd3e3b9ad9344f4e67530b0a7dcac95fc75a4209f",
+      "content_sha256": "15f5b3e5376d49cb3e902e24398aa12f40d65a42f764f2470ab6b2173155ff8c",
+      "relative_path": "memes/idle/176-啊我吗.gif",
+      "category": "idle",
+      "caption": "绫华的「PNGTuber 说话」表情，用来表达「啊我吗」（日常接话）。",
+      "caption_status": "done",
+      "tags": [
+        "日常接话",
+        "啊我吗",
+        "PNGTuber 说话"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "73d36f793bc06364a851277fb02ab37438db207bed40c987e78da35fc8d3103f": {
+      "entry_id": "73d36f793bc06364a851277fb02ab37438db207bed40c987e78da35fc8d3103f",
+      "content_sha256": "30db38713706b62c43ce51db8f307d8478c2235edcfe02986cffe2c87f11d7ff",
+      "relative_path": "memes/idle/270-左右晃悠.gif",
+      "category": "idle",
+      "caption": "绫华的「摇摆」表情，用来表达「左右晃悠」（日常接话）。",
+      "caption_status": "done",
+      "tags": [
+        "日常接话",
+        "左右晃悠",
+        "摇摆"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "0cc5b3a3663a141b9828addd1e5670bcf72eaa66d8586d84869f56d87e51cb5e": {
+      "entry_id": "0cc5b3a3663a141b9828addd1e5670bcf72eaa66d8586d84869f56d87e51cb5e",
+      "content_sha256": "c836a9039b568b1a8a44ca4f107ba674d1c2352b89b69bb3c9bfa20311a062ea",
+      "relative_path": "memes/idle/271-等你回消息.gif",
+      "category": "idle",
+      "caption": "绫华的「摇摆」表情，用来表达「等你回消息」（日常接话）。",
+      "caption_status": "done",
+      "tags": [
+        "日常接话",
+        "等你回消息",
+        "摇摆"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "42bb4b2875e096dbdc7c4ef161df82f47afe9bfd7479b8ecd70e76560b0acfda": {
+      "entry_id": "42bb4b2875e096dbdc7c4ef161df82f47afe9bfd7479b8ecd70e76560b0acfda",
+      "content_sha256": "6777465fc8f70ad8114952d9d14049fe1b824557d1a0586cb7c630f6da66b04e",
+      "relative_path": "memes/idle/178-就是你啦.gif",
+      "category": "idle",
+      "caption": "绫华的「指」表情，用来表达「就是你啦」（日常接话）。",
+      "caption_status": "done",
+      "tags": [
+        "日常接话",
+        "就是你啦",
+        "指"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "d86dbd0ad71dee89a500451d26854939ce27ab75035cde894aceb56b40a39c00": {
+      "entry_id": "d86dbd0ad71dee89a500451d26854939ce27ab75035cde894aceb56b40a39c00",
+      "content_sha256": "a26dda683b1e39ce6f020609403740a42a1e2277e15a6e95de48f4d42a5eb8aa",
+      "relative_path": "memes/like/050-说得好.gif",
+      "category": "like",
+      "caption": "绫华的「鼓掌」表情，用来表达「说得好」（真诚肯定）。",
+      "caption_status": "done",
+      "tags": [
+        "真诚肯定",
+        "说得好",
+        "鼓掌"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "cf9b6260880825bacb3eb28765eaa509a73eb17a70022e2026bb1c53fb4970eb": {
+      "entry_id": "cf9b6260880825bacb3eb28765eaa509a73eb17a70022e2026bb1c53fb4970eb",
+      "content_sha256": "d44ce72dca3a0f8cea803b3cacd907dab9d73b47d669694cd64b3d5500c5fb5c",
+      "relative_path": "memes/like/051-太精彩了.gif",
+      "category": "like",
+      "caption": "绫华的「鼓掌」表情，用来表达「太精彩了」（真诚肯定）。",
+      "caption_status": "done",
+      "tags": [
+        "真诚肯定",
+        "太精彩了",
+        "鼓掌"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "da2117c51883551a9ea954c3d998abc393f7707d79878d907f36f2532bc80bf5": {
+      "entry_id": "da2117c51883551a9ea954c3d998abc393f7707d79878d907f36f2532bc80bf5",
+      "content_sha256": "7d4dcca362f777aa87799fd44c26b9165dcbb58687c2e5b8bb302b9e384c3ca1",
+      "relative_path": "memes/like/052-掌声送给你.gif",
+      "category": "like",
+      "caption": "绫华的「鼓掌」表情，用来表达「掌声送给你」（真诚肯定）。",
+      "caption_status": "done",
+      "tags": [
+        "真诚肯定",
+        "掌声送给你",
+        "鼓掌"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "18a71dc5c8c8d4071ebd7849b01d5e2647b5224f0564c5bfff8dc76e57c80a86": {
+      "entry_id": "18a71dc5c8c8d4071ebd7849b01d5e2647b5224f0564c5bfff8dc76e57c80a86",
+      "content_sha256": "a1257c7c7cb42b1ce326313ea7aa4ae1987e67c09d8801225c8eb4154390090d",
+      "relative_path": "memes/like/121-嗯嗯同意.gif",
+      "category": "like",
+      "caption": "绫华的「点头」表情，用来表达「嗯嗯同意」（真诚肯定）。",
+      "caption_status": "done",
+      "tags": [
+        "真诚肯定",
+        "嗯嗯同意",
+        "点头"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "d00b99af26928a315993678cdf24b7f3021fe8ba5e83745d8dfdceed8e9a6463": {
+      "entry_id": "d00b99af26928a315993678cdf24b7f3021fe8ba5e83745d8dfdceed8e9a6463",
+      "content_sha256": "3f188d55040dfe68527ebe5aa140ab5676fb23d19a1aa37d45fc24447f476e8f",
+      "relative_path": "memes/like/212-满分十分.gif",
+      "category": "like",
+      "caption": "绫华的「得分(10分)」表情，用来表达「满分十分」（真诚肯定）。",
+      "caption_status": "done",
+      "tags": [
+        "真诚肯定",
+        "满分十分",
+        "得分(10分)"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "a50c5ff49c63bc7f0633ce630869c7e6393d585f7062bd9bb6bbfaceeb3c0004": {
+      "entry_id": "a50c5ff49c63bc7f0633ce630869c7e6393d585f7062bd9bb6bbfaceeb3c0004",
+      "content_sha256": "0147f72b6e075390fda30b2b2b9a378edbbb6e8e5105985cd5e4e4ff44209cf1",
+      "relative_path": "memes/like/261-给你点赞.gif",
+      "category": "like",
+      "caption": "绫华的「点赞」表情，用来表达「给你点赞」（真诚肯定）。",
+      "caption_status": "done",
+      "tags": [
+        "真诚肯定",
+        "给你点赞",
+        "点赞"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "5522ec357120e2887a562b719873356492e92eba582db13eeacb2f4017d5ce79": {
+      "entry_id": "5522ec357120e2887a562b719873356492e92eba582db13eeacb2f4017d5ce79",
+      "content_sha256": "cc384285002ef8f911af4ab45c6923d2d7a52d7db4efd2b3bc8c0268dbc65960",
+      "relative_path": "memes/happy/044-撒花庆祝.gif",
+      "category": "happy",
+      "caption": "绫华的「庆祝」表情，用来表达「撒花庆祝」（开心欢笑）。",
+      "caption_status": "done",
+      "tags": [
+        "开心欢笑",
+        "撒花庆祝"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "26efeff15b34444be123673f0c5483401557c4d1103de508773b414a173ff6ea": {
+      "entry_id": "26efeff15b34444be123673f0c5483401557c4d1103de508773b414a173ff6ea",
+      "content_sha256": "25d29e8b4301b9eec7557d2e6201d03eebbba6c3aab49c56e2db9a1fdd4be99f",
+      "relative_path": "memes/happy/047-走一个.gif",
+      "category": "happy",
+      "caption": "绫华的「干杯（啤酒）」表情，用来表达「走一个」（开心欢笑）。",
+      "caption_status": "done",
+      "tags": [
+        "开心欢笑",
+        "走一个",
+        "干杯（啤酒）"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "a010e61c0c25c5a10b0042563b45cc6078d63c1b7ffea156d77cb8cbb770e176": {
+      "entry_id": "a010e61c0c25c5a10b0042563b45cc6078d63c1b7ffea156d77cb8cbb770e176",
+      "content_sha256": "902bc40c43008fa0e965c3cbb3b255cbb4073e5706ddc2c037719e936cf31164",
+      "relative_path": "memes/happy/048-开香槟咯.gif",
+      "category": "happy",
+      "caption": "绫华的「干杯（香槟）」表情，用来表达「开香槟咯」（开心欢笑）。",
+      "caption_status": "done",
+      "tags": [
+        "开心欢笑",
+        "开香槟咯",
+        "干杯（香槟）"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "6d2d61d436786d0e86e3989906c307f2ad2148e026dc9eba9f64dfb2abab8eac": {
+      "entry_id": "6d2d61d436786d0e86e3989906c307f2ad2148e026dc9eba9f64dfb2abab8eac",
+      "content_sha256": "dd6a724b29cf2eeeda96c75ebdd9f5bf85701e34375f2ef9f735d9328f214b7a",
+      "relative_path": "memes/happy/227-一起放烟花.gif",
+      "category": "happy",
+      "caption": "绫华的「烟花棒」表情，用来表达「一起放烟花」（开心欢笑）。",
+      "caption_status": "done",
+      "tags": [
+        "开心欢笑",
+        "一起放烟花",
+        "烟花棒"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "070abf365f942737a0ab77ac0976d845456f828501317a48355aa1ace89302cf": {
+      "entry_id": "070abf365f942737a0ab77ac0976d845456f828501317a48355aa1ace89302cf",
+      "content_sha256": "f316066ebf9c2d966e8eb671279692e822d683a6534c2e987dd1335128974241",
+      "relative_path": "memes/happy/266-冠军是我们.gif",
+      "category": "happy",
+      "caption": "绫华的「胜利」表情，用来表达「冠军是我们」（开心欢笑）。",
+      "caption_status": "done",
+      "tags": [
+        "开心欢笑",
+        "冠军是我们",
+        "胜利"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "3dc06c2ed7193e4db619e8ad93d4b43b1d37b80e2e4b601afebb025b1404c469": {
+      "entry_id": "3dc06c2ed7193e4db619e8ad93d4b43b1d37b80e2e4b601afebb025b1404c469",
+      "content_sha256": "5b70083df0500296a7ca365ebedbcbe504ceffae6f019bfab42c23df294064bc",
+      "relative_path": "memes/happy/277-好耶.gif",
+      "category": "happy",
+      "caption": "绫华的「耶」表情，用来表达「好耶」（开心欢笑）。",
+      "caption_status": "done",
+      "tags": [
+        "开心欢笑",
+        "好耶",
+        "耶"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "013e1b2dee6fe3808d97352d43a515e3dc81ddf3a930375421b70fac4ee65529": {
+      "entry_id": "013e1b2dee6fe3808d97352d43a515e3dc81ddf3a930375421b70fac4ee65529",
+      "content_sha256": "f19533f22a5d2a384bd854f9b649cfe47573b795cd26a055d4a04fa8ab7ba98f",
+      "relative_path": "memes/happy/131-哈哈哈哈笑出声.gif",
+      "category": "happy",
+      "caption": "绫华的「笑」表情，用来表达「哈哈哈哈笑出声」（开心欢笑）。",
+      "caption_status": "done",
+      "tags": [
+        "开心欢笑",
+        "哈哈哈哈笑出声",
+        "笑",
+        "笑死"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "ec8b3a436444b2456c2492f7e012fcf558103ccd09567c885c7c5cd745a69cc8": {
+      "entry_id": "ec8b3a436444b2456c2492f7e012fcf558103ccd09567c885c7c5cd745a69cc8",
+      "content_sha256": "3a136cc6f343cd1feb77b7ca260e40450d146cac3146554906dcfe2912d54461",
+      "relative_path": "memes/happy/132-哈哈你看你.gif",
+      "category": "happy",
+      "caption": "绫华的「笑(指)」表情，用来表达「哈哈你看你」（开心欢笑）。",
+      "caption_status": "done",
+      "tags": [
+        "开心欢笑",
+        "哈哈你看你",
+        "笑(指)",
+        "玩梗"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "4cf2fc805529628955c9b121769245ddf6559b590d67cc44b276cadc0bc72fac": {
+      "entry_id": "4cf2fc805529628955c9b121769245ddf6559b590d67cc44b276cadc0bc72fac",
+      "content_sha256": "59563377e5210e5b1d252cb664082d4c4b13a34a96565837477f49bf6b36b036",
+      "relative_path": "memes/birthday/036-生日快乐.gif",
+      "category": "birthday",
+      "caption": "绫华的「蛋糕」表情，用来表达「生日快乐」（生日祝福）。",
+      "caption_status": "done",
+      "tags": [
+        "生日祝福",
+        "生日快乐",
+        "蛋糕"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "1fef7db2f4a18b452156ae8b1200ab37971c41ad1d0a3681787801f1330a26ec": {
+      "entry_id": "1fef7db2f4a18b452156ae8b1200ab37971c41ad1d0a3681787801f1330a26ec",
+      "content_sha256": "4a318457fd6fa0370cc6f0420dbaf6eea1e3efa1fbaaea390b2d9a886953cd3a",
+      "relative_path": "memes/gift/112-给你准备了礼物.gif",
+      "category": "gift",
+      "caption": "绫华的「礼物」表情，用来表达「给你准备了礼物」（礼物惊喜）。",
+      "caption_status": "done",
+      "tags": [
+        "礼物惊喜",
+        "给你准备了礼物",
+        "礼物"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "cc29335127b254b66bad9be169db2678399fa1735351e46e50e43e55231f6ba3": {
+      "entry_id": "cc29335127b254b66bad9be169db2678399fa1735351e46e50e43e55231f6ba3",
+      "content_sha256": "38dc896da17ca1a8737ed9b6d310697c0a4ce798c421b61a7431a1aa8e1738ba",
+      "relative_path": "memes/gift/113-快拆开看看.gif",
+      "category": "gift",
+      "caption": "绫华的「礼物」表情，用来表达「快拆开看看」（礼物惊喜）。",
+      "caption_status": "done",
+      "tags": [
+        "礼物惊喜",
+        "快拆开看看",
+        "礼物"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "f44b31d886f628448c6cc8715a0f02a79570ea17e09fd69ce85fc0f493db6739": {
+      "entry_id": "f44b31d886f628448c6cc8715a0f02a79570ea17e09fd69ce85fc0f493db6739",
+      "content_sha256": "0ebf5e28488d2ae84222ad823e0cb8cce08fe1ca66f40956153ae3197c69b860",
+      "relative_path": "memes/gift/114-礼物从天而降.gif",
+      "category": "gift",
+      "caption": "绫华的「礼物」表情，用来表达「礼物从天而降」（礼物惊喜）。",
+      "caption_status": "done",
+      "tags": [
+        "礼物惊喜",
+        "礼物从天而降",
+        "礼物"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "e37b3ec9ecb32b288d38e253e50166bdabbaf03a8274d0ac5096ce85d5699cfc": {
+      "entry_id": "e37b3ec9ecb32b288d38e253e50166bdabbaf03a8274d0ac5096ce85d5699cfc",
+      "content_sha256": "8fa0f6a9da8ecb8bc88018c20debc65507e4c434681d6acb58bcdb15ed762d64",
+      "relative_path": "memes/gift/115-惊喜请签收.gif",
+      "category": "gift",
+      "caption": "绫华的「礼物」表情，用来表达「惊喜请签收」（礼物惊喜）。",
+      "caption_status": "done",
+      "tags": [
+        "礼物惊喜",
+        "惊喜请签收",
+        "礼物"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "742728bd6a3c3574a3775a99d2bbe3129dacf40cc79c0bdbd37e50b27fc1be3f": {
+      "entry_id": "742728bd6a3c3574a3775a99d2bbe3129dacf40cc79c0bdbd37e50b27fc1be3f",
+      "content_sha256": "204326e8763b05110e2e26e99d86fbe413d25bcdc7c0c69cfeabd990efb12ab6",
+      "relative_path": "memes/gift/116-把我打包送给你.gif",
+      "category": "gift",
+      "caption": "绫华的「礼物」表情，用来表达「把我打包送给你」（礼物惊喜）。",
+      "caption_status": "done",
+      "tags": [
+        "礼物惊喜",
+        "把我打包送给你",
+        "礼物"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "85edb409a86b028a3f6d1930bb58305144a16566becfa5710ca5406b885ac74a": {
+      "entry_id": "85edb409a86b028a3f6d1930bb58305144a16566becfa5710ca5406b885ac74a",
+      "content_sha256": "20cfd3cb529b9cd4d8d5d3113c0f5347bc1b4cb1bec7908ef21c8eb27efbf4a6",
+      "relative_path": "memes/newyear/162-新年快乐2027.gif",
+      "category": "newyear",
+      "caption": "绫华的「新年（横幅）」表情，用来表达「新年快乐2027」（跨年祝福）。",
+      "caption_status": "done",
+      "tags": [
+        "跨年祝福",
+        "新年快乐2027",
+        "新年（横幅）",
+        "2027"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "86e32331e918019845379353ed2a21ae5c437690934c684c5ce3f15b4a9a47c7": {
+      "entry_id": "86e32331e918019845379353ed2a21ae5c437690934c684c5ce3f15b4a9a47c7",
+      "content_sha256": "135546bd2a38e64b01b9dbb040f79ef75772f563c77bf32d26ff1c6f64393e3c",
+      "relative_path": "memes/easter/095-复活节找彩蛋.gif",
+      "category": "easter",
+      "caption": "绫华的「复活节」表情，用来表达「复活节找彩蛋」（复活彩蛋）。",
+      "caption_status": "done",
+      "tags": [
+        "复活彩蛋",
+        "复活节找彩蛋",
+        "复活节"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "11e2acde613184d3648582117925c275194f329c12f64935bfbf6d5a25409bc0": {
+      "entry_id": "11e2acde613184d3648582117925c275194f329c12f64935bfbf6d5a25409bc0",
+      "content_sha256": "8f535ff557e2f19f9213188c0fe3651b32dcb55c694614905ab5db68e45ff5ed",
+      "relative_path": "memes/halloween/192-不给糖就捣蛋.gif",
+      "category": "halloween",
+      "caption": "绫华的「南瓜」表情，用来表达「不给糖就捣蛋」（万圣南瓜）。",
+      "caption_status": "done",
+      "tags": [
+        "万圣南瓜",
+        "不给糖就捣蛋",
+        "南瓜"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "d8f41ac2f14d9aa5c18e48d41f1d73174f5e47116bb515a55a24620e7355f187": {
+      "entry_id": "d8f41ac2f14d9aa5c18e48d41f1d73174f5e47116bb515a55a24620e7355f187",
+      "content_sha256": "7ca8d9d6ab0fbfb0cb61e3a7faabf618b6e438998f63e2426f25d0e8753cee80",
+      "relative_path": "memes/shy/022-怪不好意思的.gif",
+      "category": "shy",
+      "caption": "绫华的「脸红」表情，用来表达「怪不好意思的」（脸红害羞）。",
+      "caption_status": "done",
+      "tags": [
+        "脸红害羞",
+        "怪不好意思的"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "1fa419f99041a7e08b7ce264b4de639b4968f3f20efa6ca9234715a67a3261c5": {
+      "entry_id": "1fa419f99041a7e08b7ce264b4de639b4968f3f20efa6ca9234715a67a3261c5",
+      "content_sha256": "5907df4ac648fd7cb5ab92870f058e45eaed5305d2d2b4f8aa6ac20413de76b5",
+      "relative_path": "memes/shy/023-别夸了脸红了.gif",
+      "category": "shy",
+      "caption": "绫华的「脸红」表情，用来表达「别夸了脸红了」（脸红害羞）。",
+      "caption_status": "done",
+      "tags": [
+        "脸红害羞",
+        "别夸了脸红了"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "10d9c4dc123f105b50d05359958de73462ea6067174c423f70e85f35342b7003": {
+      "entry_id": "10d9c4dc123f105b50d05359958de73462ea6067174c423f70e85f35342b7003",
+      "content_sha256": "029835300c8b9d07f1cb0bf02f3e98f3c6a14f1cb14d99b2a0f7cd5a4a728bf9",
+      "relative_path": "memes/shy/029-拿书挡一下.gif",
+      "category": "shy",
+      "caption": "绫华的「书(脸红)」表情，用来表达「拿书挡一下」（脸红害羞）。",
+      "caption_status": "done",
+      "tags": [
+        "脸红害羞",
+        "拿书挡一下",
+        "书(脸红)"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "945b7213d765f2a1a39670639f2d9515daeb2c025dd210e9a66963f1dae3f06f": {
+      "entry_id": "945b7213d765f2a1a39670639f2d9515daeb2c025dd210e9a66963f1dae3f06f",
+      "content_sha256": "336931d8ddfc41aabbcd4088a4f016407338d1025c32aedfd761271d842f93e0",
+      "relative_path": "memes/shy/213-突然害羞.gif",
+      "category": "shy",
+      "caption": "绫华的「害羞」表情，用来表达「突然害羞」（脸红害羞）。",
+      "caption_status": "done",
+      "tags": [
+        "脸红害羞",
+        "突然害羞"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "1da0422ef8e7de25aad53e0b577fd2d7df10b4821f332ed2aab8779a7d7df1fa": {
+      "entry_id": "1da0422ef8e7de25aad53e0b577fd2d7df10b4821f332ed2aab8779a7d7df1fa",
+      "content_sha256": "da1bc2c712e9a9241cd039ce867c9a7831236e494bae339a34c34f298a5bdce7",
+      "relative_path": "memes/shy/214-被发现了.gif",
+      "category": "shy",
+      "caption": "绫华的「害羞」表情，用来表达「被发现了」（脸红害羞）。",
+      "caption_status": "done",
+      "tags": [
+        "脸红害羞",
+        "被发现了"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "9eb951fd23662ee6bc3ef722d042ce6c73c415b71f2ad66b25b4eac2d288889e": {
+      "entry_id": "9eb951fd23662ee6bc3ef722d042ce6c73c415b71f2ad66b25b4eac2d288889e",
+      "content_sha256": "aa42ce677a8d7b0a913ad297cdc65bf54febc35c0dd17c2ab5c6d726a28df8e3",
+      "relative_path": "memes/shy/215-人家会害羞啦.gif",
+      "category": "shy",
+      "caption": "绫华的「害羞」表情，用来表达「人家会害羞啦」（脸红害羞）。",
+      "caption_status": "done",
+      "tags": [
+        "脸红害羞",
+        "人家会害羞啦"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "a5b1ba2de5c4b13049aa9eb6b76f9636b8a86ab763b506874ad4c180d1ad9d37": {
+      "entry_id": "a5b1ba2de5c4b13049aa9eb6b76f9636b8a86ab763b506874ad4c180d1ad9d37",
+      "content_sha256": "650da9df334bdde0ba8578a671337c324e99fd2df36833f885bf50e0767a4d11",
+      "relative_path": "memes/love/110-被爱心击中.gif",
+      "category": "love",
+      "caption": "绫华的「被击中(爱心)」表情，用来表达「被爱心击中」（心动示爱）。",
+      "caption_status": "done",
+      "tags": [
+        "心动示爱",
+        "被爱心击中",
+        "被击中(爱心)",
+        "亲昵"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "d6aba2383dec807953cbe850c0c21246a0e4e2622403e1d5a49346d2a12d1fdd": {
+      "entry_id": "d6aba2383dec807953cbe850c0c21246a0e4e2622403e1d5a49346d2a12d1fdd",
+      "content_sha256": "ece050a89e810337d89e5ce3341f8c761c12ebfad6075e2b18541cfc81e3a075",
+      "relative_path": "memes/love/141-情书请查收.gif",
+      "category": "love",
+      "caption": "绫华的「情书」表情，用来表达「情书请查收」（心动示爱）。",
+      "caption_status": "done",
+      "tags": [
+        "心动示爱",
+        "情书请查收",
+        "情书",
+        "亲昵"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "f771d4e3c28be7487116d3746ef359b3c8f7daa05c230f88957c46e11c198045": {
+      "entry_id": "f771d4e3c28be7487116d3746ef359b3c8f7daa05c230f88957c46e11c198045",
+      "content_sha256": "d4e65ca7ffb912152f8247cd2d6157bbb50458ba9c7e9b52d1f3ded365507407",
+      "relative_path": "memes/love/144-心动了.gif",
+      "category": "love",
+      "caption": "绫华的「爱心」表情，用来表达「心动了」（心动示爱）。",
+      "caption_status": "done",
+      "tags": [
+        "心动示爱",
+        "心动了",
+        "爱心",
+        "比心",
+        "亲昵"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "2c2426419f6556e470f0ee3d4d8312bd07cf24c14f2ebae089007cb87fafc8a3": {
+      "entry_id": "2c2426419f6556e470f0ee3d4d8312bd07cf24c14f2ebae089007cb87fafc8a3",
+      "content_sha256": "a8e1857534b88e3d2b32dd8c5dc4a8896a7c6871b1aaf9f8b4896703be41e661",
+      "relative_path": "memes/love/145-爱心发射.gif",
+      "category": "love",
+      "caption": "绫华的「爱心」表情，用来表达「爱心发射」（心动示爱）。",
+      "caption_status": "done",
+      "tags": [
+        "心动示爱",
+        "爱心发射",
+        "爱心",
+        "比心",
+        "亲昵"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "f98ea6dbf4d50bee9ba96bc20ff01207488eb5bbcb3c096eeaa19ebc4f45ac2e": {
+      "entry_id": "f98ea6dbf4d50bee9ba96bc20ff01207488eb5bbcb3c096eeaa19ebc4f45ac2e",
+      "content_sha256": "cc2c41a643ba9e38aa28f689c813f71b47a47d54facca04387bb5f660ee48d72",
+      "relative_path": "memes/love/146-送你一颗心.gif",
+      "category": "love",
+      "caption": "绫华的「爱心」表情，用来表达「送你一颗心」（心动示爱）。",
+      "caption_status": "done",
+      "tags": [
+        "心动示爱",
+        "送你一颗心",
+        "爱心",
+        "比心",
+        "亲昵"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "f81f085c6421db4ca23f5da2daddc9a00298ea574c6709504c729008b1f42e37": {
+      "entry_id": "f81f085c6421db4ca23f5da2daddc9a00298ea574c6709504c729008b1f42e37",
+      "content_sha256": "7a8f19e20a8c984fe319f6db32dc63608158b643dabed97c65b55d2b5bbff1a8",
+      "relative_path": "memes/love/202-送你一朵玫瑰.gif",
+      "category": "love",
+      "caption": "绫华的「玫瑰」表情，用来表达「送你一朵玫瑰」（心动示爱）。",
+      "caption_status": "done",
+      "tags": [
+        "心动示爱",
+        "送你一朵玫瑰",
+        "玫瑰",
+        "比心",
+        "亲昵"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "d29ef9c8968df999a19fb22ef3ff66725b42457d5831a5d9359d9e1312a16de5": {
+      "entry_id": "d29ef9c8968df999a19fb22ef3ff66725b42457d5831a5d9359d9e1312a16de5",
+      "content_sha256": "ab2790cd6b7a48a6570b57e9ad652d920456d7cb352d96371fbd88c68bffdc1b",
+      "relative_path": "memes/cuddle/031-碰碰鼻尖.gif",
+      "category": "cuddle",
+      "caption": "绫华的「碰鼻子」表情，用来表达「碰碰鼻尖」（撒娇贴贴）。",
+      "caption_status": "done",
+      "tags": [
+        "撒娇贴贴",
+        "碰碰鼻尖",
+        "碰鼻子",
+        "亲昵"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "9cd235a113cfbb874c5051b71cc60aec68408b85aa13c02b35f3d48be8d9b964": {
+      "entry_id": "9cd235a113cfbb874c5051b71cc60aec68408b85aa13c02b35f3d48be8d9b964",
+      "content_sha256": "cbe8b127f35f22dd25c47160b230d23d47ed215e27516dbdaf21479b28173973",
+      "relative_path": "memes/cuddle/045-捏捏脸.gif",
+      "category": "cuddle",
+      "caption": "绫华的「挤脸颊」表情，用来表达「捏捏脸」（撒娇贴贴）。",
+      "caption_status": "done",
+      "tags": [
+        "撒娇贴贴",
+        "捏捏脸",
+        "挤脸颊",
+        "亲昵"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "29ffc8a30e3cad91e0f3a557f5b97559790f62565f526b6474d1ec40b3f4f43e": {
+      "entry_id": "29ffc8a30e3cad91e0f3a557f5b97559790f62565f526b6474d1ec40b3f4f43e",
+      "content_sha256": "729571bef650d7e7d150248928681e05d2fb2aaf8a1f142d11376b6335b7887d",
+      "relative_path": "memes/cuddle/062-抱紧小伙伴.gif",
+      "category": "cuddle",
+      "caption": "绫华的「舒适（吉祥物）」表情，用来表达「抱紧小伙伴」（撒娇贴贴）。",
+      "caption_status": "done",
+      "tags": [
+        "撒娇贴贴",
+        "抱紧小伙伴",
+        "舒适（吉祥物）"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "0bf7c4271175dda57d2a995a7c881f3ef6ea47944d0950191833eb67c04fb79c": {
+      "entry_id": "0bf7c4271175dda57d2a995a7c881f3ef6ea47944d0950191833eb67c04fb79c",
+      "content_sha256": "f21093969108dd26f641daf1cf91d5bb148143bc9a101e176880d8f9bb4ed9eb",
+      "relative_path": "memes/cuddle/169-亲亲抱枕.gif",
+      "category": "cuddle",
+      "caption": "绫华的「枕头(舔)」表情，用来表达「亲亲抱枕」（撒娇贴贴）。",
+      "caption_status": "done",
+      "tags": [
+        "撒娇贴贴",
+        "亲亲抱枕",
+        "枕头(舔)",
+        "比心",
+        "亲昵"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "0d87c68604f2235c7bc33f54ba05fa1a71ce63ea16fbe61df25695bba8fd9ac8": {
+      "entry_id": "0d87c68604f2235c7bc33f54ba05fa1a71ce63ea16fbe61df25695bba8fd9ac8",
+      "content_sha256": "77ac40476fc2bbb22bb8d5b67701f8e321e3e9d0b21ee6f4c80f4e36a4d9508f",
+      "relative_path": "memes/cuddle/170-抱着蹭蹭.gif",
+      "category": "cuddle",
+      "caption": "绫华的「枕头(蹭)」表情，用来表达「抱着蹭蹭」（撒娇贴贴）。",
+      "caption_status": "done",
+      "tags": [
+        "撒娇贴贴",
+        "抱着蹭蹭",
+        "枕头(蹭)",
+        "比心",
+        "亲昵"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "2ec7d3b9ccb462fa251fab478234ede15b3d7e335297039d1277aef5371adcd6": {
+      "entry_id": "2ec7d3b9ccb462fa251fab478234ede15b3d7e335297039d1277aef5371adcd6",
+      "content_sha256": "1f68bf68cdcf51bcc3bd51ef7dabe657cf7f09e01fe9bd47bb85d98cc06790b7",
+      "relative_path": "memes/cuddle/171-贴贴不撒手.gif",
+      "category": "cuddle",
+      "caption": "绫华的「枕头(蹭2)」表情，用来表达「贴贴不撒手」（撒娇贴贴）。",
+      "caption_status": "done",
+      "tags": [
+        "撒娇贴贴",
+        "贴贴不撒手",
+        "枕头(蹭2)",
+        "比心",
+        "亲昵"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "ddba75f7062740cdd2a79269142bd3aaaab6798fd8dcc42d27523de83e2fbc1b": {
+      "entry_id": "ddba75f7062740cdd2a79269142bd3aaaab6798fd8dcc42d27523de83e2fbc1b",
+      "content_sha256": "2e64ea2801a2987f6b458b320ffeea8cb92db12149e8f74e4de27fc5573b91e3",
+      "relative_path": "memes/pat/167-摸摸头就好了.gif",
+      "category": "pat",
+      "caption": "绫华的「摸头」表情，用来表达「摸摸头就好了」（摸头安慰）。",
+      "caption_status": "done",
+      "tags": [
+        "摸头安慰",
+        "摸摸头就好了"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "fb657289b2f9888c3c9e832745aef63b23e93e257f202e2e3e01e33eaf9017a1": {
+      "entry_id": "fb657289b2f9888c3c9e832745aef63b23e93e257f202e2e3e01e33eaf9017a1",
+      "content_sha256": "5903cca9a65685845239768fdfeec0b9cbd5782dacc420ef3d468e4a04b993c4",
+      "relative_path": "memes/pat/168-再摸一下.gif",
+      "category": "pat",
+      "caption": "绫华的「摸头」表情，用来表达「再摸一下」（摸头安慰）。",
+      "caption_status": "done",
+      "tags": [
+        "摸头安慰",
+        "再摸一下"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "03404baaf98d7edbda3991fcb16dd2e5b4ea4e552fdfbc460dfb96b1083105b6": {
+      "entry_id": "03404baaf98d7edbda3991fcb16dd2e5b4ea4e552fdfbc460dfb96b1083105b6",
+      "content_sha256": "5705a49c7ce606916380fba91ebc52144250c90a99c6a3a1f479ff604777184f",
+      "relative_path": "memes/pat/191-乖乖趴好.gif",
+      "category": "pat",
+      "caption": "绫华的「按」表情，用来表达「乖乖趴好」（摸头安慰）。",
+      "caption_status": "done",
+      "tags": [
+        "摸头安慰",
+        "乖乖趴好",
+        "按"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "813e48e8f9b18da0924765340231edc43192fa3994dbfb7ce633427ab7eee1e2": {
+      "entry_id": "813e48e8f9b18da0924765340231edc43192fa3994dbfb7ce633427ab7eee1e2",
+      "content_sha256": "b9bb351cb2742a50d40a6a3c1a8922d133cd07855d8516eeeaa17d33b3cc1303",
+      "relative_path": "memes/pat/203-揉揉脑袋.gif",
+      "category": "pat",
+      "caption": "绫华的「揉头」表情，用来表达「揉揉脑袋」（摸头安慰）。",
+      "caption_status": "done",
+      "tags": [
+        "摸头安慰",
+        "揉揉脑袋",
+        "揉头"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "8a631d15be840cabd598910131866cc133f3231d1c8f29f26e8f442e24943380": {
+      "entry_id": "8a631d15be840cabd598910131866cc133f3231d1c8f29f26e8f442e24943380",
+      "content_sha256": "4d653eff03f099bf512cd26c5b1eda6c67f743db26b547602b94506b0c093d30",
+      "relative_path": "memes/pat/204-给小家伙顺毛.gif",
+      "category": "pat",
+      "caption": "绫华的「揉（吉祥物）」表情，用来表达「给小家伙顺毛」（摸头安慰）。",
+      "caption_status": "done",
+      "tags": [
+        "摸头安慰",
+        "给小家伙顺毛",
+        "揉（吉祥物）"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "59ee9e568a28e4387d5cd257f531852dbf442919fd4f4467498922fb0c3a9d5a": {
+      "entry_id": "59ee9e568a28e4387d5cd257f531852dbf442919fd4f4467498922fb0c3a9d5a",
+      "content_sha256": "42487e5f6b51e78315ebfa4b0c7f735f8976bc9e9fc012f3a2fe53941dbe7d85",
+      "relative_path": "memes/cheer/046-加油加油.gif",
+      "category": "cheer",
+      "caption": "绫华的「加油」表情，用来表达「加油加油」（加油应援）。",
+      "caption_status": "done",
+      "tags": [
+        "加油应援",
+        "加油加油",
+        "加油"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "5d4ec98673d3efb4ee34a1d6c5e6e43ec648a712eeb9de8fd10bb9e944ae452c": {
+      "entry_id": "5d4ec98673d3efb4ee34a1d6c5e6e43ec648a712eeb9de8fd10bb9e944ae452c",
+      "content_sha256": "3618f78792e7d9cd3c7f47de478527467410d311f4b571458ca8814c2bc7a774",
+      "relative_path": "memes/cheer/136-为你打call.gif",
+      "category": "cheer",
+      "caption": "绫华的「荧光棒」表情，用来表达「为你打call」（加油应援）。",
+      "caption_status": "done",
+      "tags": [
+        "加油应援",
+        "为你打call",
+        "荧光棒"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "2317d6ebedb1415cc10549657cf1c3ed70cffd17f223c1e48d95ff2aa3b34840": {
+      "entry_id": "2317d6ebedb1415cc10549657cf1c3ed70cffd17f223c1e48d95ff2aa3b34840",
+      "content_sha256": "1d1c5df30dfb5f1f8b5f843c66a9b67fff9a821724793c053db1ff1f95d9d450",
+      "relative_path": "memes/cheer/137-全场荧光棒.gif",
+      "category": "cheer",
+      "caption": "绫华的「荧光棒」表情，用来表达「全场荧光棒」（加油应援）。",
+      "caption_status": "done",
+      "tags": [
+        "加油应援",
+        "全场荧光棒",
+        "荧光棒"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "d2666993bf79e8ba5edbec92506ecaadba0b10eb44da2357fbe0aa1fd4b317fc": {
+      "entry_id": "d2666993bf79e8ba5edbec92506ecaadba0b10eb44da2357fbe0aa1fd4b317fc",
+      "content_sha256": "c961f2870370e5f7156efbf7357bbd4f50b4c06eb8f6ac1acef97976cd6269ae",
+      "relative_path": "memes/wish/185-拜托拜托.gif",
+      "category": "wish",
+      "caption": "绫华的「祈祷」表情，用来表达「拜托拜托」（祈愿期待）。",
+      "caption_status": "done",
+      "tags": [
+        "祈愿期待",
+        "拜托拜托",
+        "许愿"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "d350c6d0b0e0399a37ed00919a7134ebe83cc7cfdb5f9cfe2366cd7770382466": {
+      "entry_id": "d350c6d0b0e0399a37ed00919a7134ebe83cc7cfdb5f9cfe2366cd7770382466",
+      "content_sha256": "6342711671408d4679d09a76ac220b41a85e7bc6219d86ff606e147285293db5",
+      "relative_path": "memes/wish/186-求求了.gif",
+      "category": "wish",
+      "caption": "绫华的「祈祷」表情，用来表达「求求了」（祈愿期待）。",
+      "caption_status": "done",
+      "tags": [
+        "祈愿期待",
+        "求求了",
+        "许愿"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "e44009f499f22ed4f83095dad2ebb66b327f95577773e10a979f082ac0aea813": {
+      "entry_id": "e44009f499f22ed4f83095dad2ebb66b327f95577773e10a979f082ac0aea813",
+      "content_sha256": "452728b4dc9dcf8a3a57f7c7952b4b5d63d6ea1f5499fbda6da09b4b93a39d4c",
+      "relative_path": "memes/wish/187-祝你好运.gif",
+      "category": "wish",
+      "caption": "绫华的「祈祷（祝福 1）」表情，用来表达「祝你好运」（祈愿期待）。",
+      "caption_status": "done",
+      "tags": [
+        "祈愿期待",
+        "祝你好运",
+        "祈祷（祝福 1）",
+        "许愿"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "8d07bdb94e928dc15f26230bd1f60b80ae6e7fd3fb46b76fa245b7fa1b6fef5b": {
+      "entry_id": "8d07bdb94e928dc15f26230bd1f60b80ae6e7fd3fb46b76fa245b7fa1b6fef5b",
+      "content_sha256": "c3a47ea69901e78dc38036e0b51360a8c930b045395044715ada30d625882b85",
+      "relative_path": "memes/wish/188-接好运.gif",
+      "category": "wish",
+      "caption": "绫华的「祈祷（祝福 2）」表情，用来表达「接好运」（祈愿期待）。",
+      "caption_status": "done",
+      "tags": [
+        "祈愿期待",
+        "接好运",
+        "祈祷（祝福 2）",
+        "许愿"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "18507ecdaccf876d4a05bd1f2535de6ffc6159bbb6222ff34742af6ce0246ce2": {
+      "entry_id": "18507ecdaccf876d4a05bd1f2535de6ffc6159bbb6222ff34742af6ce0246ce2",
+      "content_sha256": "38a928e416e2a2b0bdf731e01c38c3d297e058765d1e0f7e5272f11463e6717b",
+      "relative_path": "memes/wish/189-含泪许愿.gif",
+      "category": "wish",
+      "caption": "绫华的「祈祷（Cry 1）」表情，用来表达「含泪许愿」（祈愿期待）。",
+      "caption_status": "done",
+      "tags": [
+        "祈愿期待",
+        "含泪许愿",
+        "祈祷（Cry 1）",
+        "许愿"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "80bccf04b6969900455a4c3fbf87aaa768c0ea40be9a7df4aad1f80ca265966d": {
+      "entry_id": "80bccf04b6969900455a4c3fbf87aaa768c0ea40be9a7df4aad1f80ca265966d",
+      "content_sha256": "2fb5ae8a6dc0aebde1d5420064ab549943770c0d785d9cf7cf23a5dc1a9cca48",
+      "relative_path": "memes/wish/190-求你了救救孩子.gif",
+      "category": "wish",
+      "caption": "绫华的「祈祷（Cry 2）」表情，用来表达「求你了救救孩子」（祈愿期待）。",
+      "caption_status": "done",
+      "tags": [
+        "祈愿期待",
+        "求你了救救孩子",
+        "祈祷（Cry 2）",
+        "许愿"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "1619fb81b4efafa20e40fba0dfa02e2b757b7984e2237c5a76389eddcf7e9572": {
+      "entry_id": "1619fb81b4efafa20e40fba0dfa02e2b757b7984e2237c5a76389eddcf7e9572",
+      "content_sha256": "1cdf55cd2ad5096c51ae24686f4379f1cebcf43336ca24ef6d65134c3de21f72",
+      "relative_path": "memes/wish/228-好期待.gif",
+      "category": "wish",
+      "caption": "绫华的「期待」表情，用来表达「好期待」（祈愿期待）。",
+      "caption_status": "done",
+      "tags": [
+        "祈愿期待",
+        "好期待",
+        "许愿"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "a5c4d814881b5ec9fbc5ad54306e15eb9918c06d4c89aeb14168a9f95d68fa7f": {
+      "entry_id": "a5c4d814881b5ec9fbc5ad54306e15eb9918c06d4c89aeb14168a9f95d68fa7f",
+      "content_sha256": "aebd1434219df49e2923e2ed5c02a62662eb48e228d759119ca4bcbd6de6c591",
+      "relative_path": "memes/wish/229-星星眼等更新.gif",
+      "category": "wish",
+      "caption": "绫华的「期待」表情，用来表达「星星眼等更新」（祈愿期待）。",
+      "caption_status": "done",
+      "tags": [
+        "祈愿期待",
+        "星星眼等更新",
+        "许愿"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "d5d0feb6b4b760ed5aa1861a7f9d95ea263b01d409b732c7181e94b44961fd5e": {
+      "entry_id": "d5d0feb6b4b760ed5aa1861a7f9d95ea263b01d409b732c7181e94b44961fd5e",
+      "content_sha256": "ee0391501b2f3601b1a69d5b8f850034f4ad5eb64386d57803fa76ecfaf85d74",
+      "relative_path": "memes/wish/230-求投喂.gif",
+      "category": "wish",
+      "caption": "绫华的「期待」表情，用来表达「求投喂」（祈愿期待）。",
+      "caption_status": "done",
+      "tags": [
+        "祈愿期待",
+        "求投喂",
+        "许愿"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "2691b27c61b29a0303be95493bf9f1b18322942f17ae3bb511b052f8531d4d4e": {
+      "entry_id": "2691b27c61b29a0303be95493bf9f1b18322942f17ae3bb511b052f8531d4d4e",
+      "content_sha256": "572b57011a23039fa6d8e40c9ca39a6fcee8f721566732a29edcace5713ec05a",
+      "relative_path": "memes/sad/069-哇地哭出来.gif",
+      "category": "sad",
+      "caption": "绫华的「哭」表情，用来表达「哇地哭出来」（委屈难过）。",
+      "caption_status": "done",
+      "tags": [
+        "委屈难过",
+        "哇地哭出来",
+        "哭"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "25bcd4c0bbe22f126df5828f777a5e4a5486269b6382a2decf9c19f0b791aef8": {
+      "entry_id": "25bcd4c0bbe22f126df5828f777a5e4a5486269b6382a2decf9c19f0b791aef8",
+      "content_sha256": "e0bcbf9c208df99f9c1975ac357566d515b71301e35328adfc78de9d2eec97dc",
+      "relative_path": "memes/sad/070-眼泪汪汪.gif",
+      "category": "sad",
+      "caption": "绫华的「哭」表情，用来表达「眼泪汪汪」（委屈难过）。",
+      "caption_status": "done",
+      "tags": [
+        "委屈难过",
+        "眼泪汪汪",
+        "哭"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "11b9b3dd5e9cab8cfa325aae01e8b14a7a77f9c7bf5398905035181f6ffea233": {
+      "entry_id": "11b9b3dd5e9cab8cfa325aae01e8b14a7a77f9c7bf5398905035181f6ffea233",
+      "content_sha256": "dde3baa809befbfdfcd49dda00c9d5e8bb08a2f94cbbed7640368335940ed063",
+      "relative_path": "memes/sad/071-哭到缺氧.gif",
+      "category": "sad",
+      "caption": "绫华的「哭」表情，用来表达「哭到缺氧」（委屈难过）。",
+      "caption_status": "done",
+      "tags": [
+        "委屈难过",
+        "哭到缺氧",
+        "哭"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "39b8379032819876632662e30527f184da0fe18cd5e051af352dbc7080306e32": {
+      "entry_id": "39b8379032819876632662e30527f184da0fe18cd5e051af352dbc7080306e32",
+      "content_sha256": "fd8cafa283605aeece7267a5d1f975bb190cd670f6b665f1bf7c0abbc5af436a",
+      "relative_path": "memes/sad/123-受伤了.gif",
+      "category": "sad",
+      "caption": "绫华的「受伤」表情，用来表达「受伤了」（委屈难过）。",
+      "caption_status": "done",
+      "tags": [
+        "委屈难过",
+        "受伤了",
+        "受伤"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "e9329d2945bf4f0575951bc352f2c57301cee322ca8cf73a381df9a0b26c235e": {
+      "entry_id": "e9329d2945bf4f0575951bc352f2c57301cee322ca8cf73a381df9a0b26c235e",
+      "content_sha256": "49e780c6b5cd2fbf790e9c486e25dc0abd73518da0a20bc6a55f7dbce11bd1d4",
+      "relative_path": "memes/sick/021-擤个鼻涕.gif",
+      "category": "sick",
+      "caption": "绫华的「吹鼻子」表情，用来表达「擤个鼻涕」（身体不适）。",
+      "caption_status": "done",
+      "tags": [
+        "身体不适",
+        "擤个鼻涕",
+        "吹鼻子"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "af0ad8701f25b08716f8bf3e62d488ffd86c6fae29bccbe2e5a26e7efcad5af2": {
+      "entry_id": "af0ad8701f25b08716f8bf3e62d488ffd86c6fae29bccbe2e5a26e7efcad5af2",
+      "content_sha256": "8ff24badc686757a330ffd48685ec62cbdcfc15599bb966326365053f7816b80",
+      "relative_path": "memes/sick/216-发烧了.gif",
+      "category": "sick",
+      "caption": "绫华的「生病」表情，用来表达「发烧了」（身体不适）。",
+      "caption_status": "done",
+      "tags": [
+        "身体不适",
+        "发烧了",
+        "生病"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "7a471b610ae9497cd37c6b171236d200d32d17fd4d36d081d9b96db5dcea020d": {
+      "entry_id": "7a471b610ae9497cd37c6b171236d200d32d17fd4d36d081d9b96db5dcea020d",
+      "content_sha256": "3c73cf8bf63bb9cce60f4fa741605925195dbc8b6dab50d8437b253d9e25c8da",
+      "relative_path": "memes/sick/217-今天请病假.gif",
+      "category": "sick",
+      "caption": "绫华的「生病(床)」表情，用来表达「今天请病假」（身体不适）。",
+      "caption_status": "done",
+      "tags": [
+        "身体不适",
+        "今天请病假",
+        "生病(床)"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "2f1d8214d68e57288f26415a71b542f2c980e2dbc9053636f7b0551e7740532b": {
+      "entry_id": "2f1d8214d68e57288f26415a71b542f2c980e2dbc9053636f7b0551e7740532b",
+      "content_sha256": "5d34b235aedd5d0e46f57aef07b82cef576f547a1adf73c9547919f8351556ba",
+      "relative_path": "memes/sleep/221-晚安好梦.gif",
+      "category": "sleep",
+      "caption": "绫华的「睡觉(普通)」表情，用来表达「晚安好梦」（困倦晚安）。",
+      "caption_status": "done",
+      "tags": [
+        "困倦晚安",
+        "晚安好梦",
+        "睡觉(普通)"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "a9429ec3e5b0d1cade37f7fbb6209e628ef22adf9ff3d4cd6773565f937a8b9c": {
+      "entry_id": "a9429ec3e5b0d1cade37f7fbb6209e628ef22adf9ff3d4cd6773565f937a8b9c",
+      "content_sha256": "04bae232409d3ffada4b3b4721200b5ce7cb6a3c54e73a2b8f8b265a0c6a5998",
+      "relative_path": "memes/sleep/222-睡前再刷五分钟.gif",
+      "category": "sleep",
+      "caption": "绫华的「睡觉(准备阶段1)」表情，用来表达「睡前再刷五分钟」（困倦晚安）。",
+      "caption_status": "done",
+      "tags": [
+        "困倦晚安",
+        "睡前再刷五分钟",
+        "睡觉(准备阶段1)"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "bdb0360d273b5fce6d5f0ea86ab4e216514e4167857a076fb9814d6cf02e9387": {
+      "entry_id": "bdb0360d273b5fce6d5f0ea86ab4e216514e4167857a076fb9814d6cf02e9387",
+      "content_sha256": "fa90fb0c8ea1581de10710a296b0282fcc6eb433decfb6a2e09d7fc3a5846850",
+      "relative_path": "memes/sleep/223-还不想睡.gif",
+      "category": "sleep",
+      "caption": "绫华的「睡觉(准备阶段2)」表情，用来表达「还不想睡」（困倦晚安）。",
+      "caption_status": "done",
+      "tags": [
+        "困倦晚安",
+        "还不想睡",
+        "睡觉(准备阶段2)"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "59eb2d2e9ed54241be837c237cd31e96b1fc7716312d6dd20c3f587df8ea14e9": {
+      "entry_id": "59eb2d2e9ed54241be837c237cd31e96b1fc7716312d6dd20c3f587df8ea14e9",
+      "content_sha256": "1b00913277286adc7ced3603a5d1e1290d70828f5eae975c5df7338f0ead6bf9",
+      "relative_path": "memes/sleep/224-呼呼大睡.gif",
+      "category": "sleep",
+      "caption": "绫华的「睡觉 (UU)」表情，用来表达「呼呼大睡」（困倦晚安）。",
+      "caption_status": "done",
+      "tags": [
+        "困倦晚安",
+        "呼呼大睡",
+        "睡觉 (UU)"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "7fdaa0e93facc10b36648dfb8e3cb51f7bb7de662003d3a7cc13f436ba712f77": {
+      "entry_id": "7fdaa0e93facc10b36648dfb8e3cb51f7bb7de662003d3a7cc13f436ba712f77",
+      "content_sha256": "fb955dd11b0f25490cc00de3d2937f6bdfbd9dc1ef925a8c1cbb65563035ec90",
+      "relative_path": "memes/angry/007-气成河豚.gif",
+      "category": "angry",
+      "caption": "绫华的「生气」表情，用来表达「气成河豚」（拍桌抗议）。",
+      "caption_status": "done",
+      "tags": [
+        "拍桌抗议",
+        "气成河豚"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "e98cb9ee33a5f06f1c882ee30e7f489be0cc243f5d5a4b4c9e778a3335961b05": {
+      "entry_id": "e98cb9ee33a5f06f1c882ee30e7f489be0cc243f5d5a4b4c9e778a3335961b05",
+      "content_sha256": "87a3bf97444125e7d863cc13344160ca0796b8af6dbdc4c944c1c4d56b0bbd6e",
+      "relative_path": "memes/angry/024-拍桌抗议.gif",
+      "category": "angry",
+      "caption": "绫华的「拍桌(帧)」表情，用来表达「拍桌抗议」（拍桌抗议）。",
+      "caption_status": "done",
+      "tags": [
+        "拍桌抗议",
+        "拍桌(帧)"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "f578496bdcc10a8155e3f81285a694cb09359ff563775054ea6633e34bb324cd": {
+      "entry_id": "f578496bdcc10a8155e3f81285a694cb09359ff563775054ea6633e34bb324cd",
+      "content_sha256": "c82396a3f0a0878c5ced9983c320ad1e2b0e3291d44fe75e7b046ee1a1dbf07b",
+      "relative_path": "memes/angry/025-左手拍桌.gif",
+      "category": "angry",
+      "caption": "绫华的「拍桌(左手帧)」表情，用来表达「左手拍桌」（拍桌抗议）。",
+      "caption_status": "done",
+      "tags": [
+        "拍桌抗议",
+        "左手拍桌",
+        "拍桌(左手帧)"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "ac36b90acf2c148ba6f510fe7b4cae8012a31f0276b21ac38297fc889088e2aa": {
+      "entry_id": "ac36b90acf2c148ba6f510fe7b4cae8012a31f0276b21ac38297fc889088e2aa",
+      "content_sha256": "42bc4583b028f1717cdb0e5a5622805503c35a068f01a0d0b0be971d11eba4bd",
+      "relative_path": "memes/angry/026-右手拍桌.gif",
+      "category": "angry",
+      "caption": "绫华的「拍桌(右手帧)」表情，用来表达「右手拍桌」（拍桌抗议）。",
+      "caption_status": "done",
+      "tags": [
+        "拍桌抗议",
+        "右手拍桌",
+        "拍桌(右手帧)"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "852112107b2ac534f961d214b0ed81a1d29f946285a940e0034dba84f48f465a": {
+      "entry_id": "852112107b2ac534f961d214b0ed81a1d29f946285a940e0034dba84f48f465a",
+      "content_sha256": "8060f51001244e38190ad4655a91672dc9b862320f622a6871a9c5248ec34614",
+      "relative_path": "memes/angry/027-给我个说法.gif",
+      "category": "angry",
+      "caption": "绫华的「拍桌(平滑)」表情，用来表达「给我个说法」（拍桌抗议）。",
+      "caption_status": "done",
+      "tags": [
+        "拍桌抗议",
+        "给我个说法",
+        "拍桌(平滑)"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "3ee7d7f1326c95904d5fc4820d6b17e441e0466d8fbe0cc099d0454e6c836ae7": {
+      "entry_id": "3ee7d7f1326c95904d5fc4820d6b17e441e0466d8fbe0cc099d0454e6c836ae7",
+      "content_sha256": "4e0ef4c02e5a4dff6e5df7209294a61de4b33764fab01be48fc9db09b4431a8f",
+      "relative_path": "memes/bonk/014-啊呜咬住.gif",
+      "category": "bonk",
+      "caption": "绫华的「咬」表情，用来表达「啊呜咬住」（轻轻打闹）。",
+      "caption_status": "done",
+      "tags": [
+        "轻轻打闹",
+        "啊呜咬住",
+        "咬",
+        "斗图"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "9b1aa4b683c006307672fc2b42a1931985a309864416192f3277e7b31eb56905": {
+      "entry_id": "9b1aa4b683c006307672fc2b42a1931985a309864416192f3277e7b31eb56905",
+      "content_sha256": "6bf782bfa5a8e82243ff7a8a2f0db3fc1b176b7c4749ada1731fd94bd449f13d",
+      "relative_path": "memes/bonk/015-再皮咬你.gif",
+      "category": "bonk",
+      "caption": "绫华的「咬」表情，用来表达「再皮咬你」（轻轻打闹）。",
+      "caption_status": "done",
+      "tags": [
+        "轻轻打闹",
+        "再皮咬你",
+        "咬",
+        "斗图"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "786865001d626f6c7ef1e9de9fe53b1552449e5d115b03ace1b6e3989cd6f24a": {
+      "entry_id": "786865001d626f6c7ef1e9de9fe53b1552449e5d115b03ace1b6e3989cd6f24a",
+      "content_sha256": "c7f21305442087764266376d70dea20c03c73699587b7ead29789a3816796780",
+      "relative_path": "memes/bonk/028-吃我一锤.gif",
+      "category": "bonk",
+      "caption": "绫华的「敲头」表情，用来表达「吃我一锤」（轻轻打闹）。",
+      "caption_status": "done",
+      "tags": [
+        "轻轻打闹",
+        "吃我一锤",
+        "敲头",
+        "斗图"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "2657a00f91c69c2859de0e6ffb56c745cef1f2d9ec4157475a791f55d21ffb8a": {
+      "entry_id": "2657a00f91c69c2859de0e6ffb56c745cef1f2d9ec4157475a791f55d21ffb8a",
+      "content_sha256": "845d3457b5f6441e5a5fac7ea0c4f25a1ec72caec1cf127003df46e82d2e56f6",
+      "relative_path": "memes/bonk/193-小拳拳.gif",
+      "category": "bonk",
+      "caption": "绫华的「捶打」表情，用来表达「小拳拳」（轻轻打闹）。",
+      "caption_status": "done",
+      "tags": [
+        "轻轻打闹",
+        "小拳拳",
+        "捶打",
+        "斗图"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "90b07d397e1f8edf79a32415197f0440d90a3282735927227386c36e6f7410ec": {
+      "entry_id": "90b07d397e1f8edf79a32415197f0440d90a3282735927227386c36e6f7410ec",
+      "content_sha256": "99db7b7461ca621c2c1da3d3fd49392a38df1ad969d097bb2a8be493f429450a",
+      "relative_path": "memes/bonk/194-气得捶你.gif",
+      "category": "bonk",
+      "caption": "绫华的「捶打（生气）」表情，用来表达「气得捶你」（轻轻打闹）。",
+      "caption_status": "done",
+      "tags": [
+        "轻轻打闹",
+        "气得捶你",
+        "捶打（生气）"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "83be829d3b7610b930c9be9f2da70fbed1498577cfa5ab53ba75a51857b82c36": {
+      "entry_id": "83be829d3b7610b930c9be9f2da70fbed1498577cfa5ab53ba75a51857b82c36",
+      "content_sha256": "a157b2c6a449f388e2452a8cc75153192d5e415cab2e386c39c844606174104b",
+      "relative_path": "memes/bonk/225-拖鞋准备.gif",
+      "category": "bonk",
+      "caption": "绫华的「拖鞋」表情，用来表达「拖鞋准备」（轻轻打闹）。",
+      "caption_status": "done",
+      "tags": [
+        "轻轻打闹",
+        "拖鞋准备",
+        "拖鞋",
+        "斗图"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "24d55600a38f2d308d8ae33c8120459f4e38ae3dddb09701ab5173dbab1db154": {
+      "entry_id": "24d55600a38f2d308d8ae33c8120459f4e38ae3dddb09701ab5173dbab1db154",
+      "content_sha256": "f01ea4fe343d54c34f56ba1d3c1699f8d818bc79b0d4baf003a5b81519fcad24",
+      "relative_path": "memes/bonk/226-看我飞拖鞋.gif",
+      "category": "bonk",
+      "caption": "绫华的「拖鞋」表情，用来表达「看我飞拖鞋」（轻轻打闹）。",
+      "caption_status": "done",
+      "tags": [
+        "轻轻打闹",
+        "看我飞拖鞋",
+        "拖鞋",
+        "斗图"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "e3277c997e2f5c1a09a2bbb310bc6725f7ca6089b7ebd1b9569e1d645b6c8acf": {
+      "entry_id": "e3277c997e2f5c1a09a2bbb310bc6725f7ca6089b7ebd1b9569e1d645b6c8acf",
+      "content_sha256": "21687ddc5126a34047f27c95a9b86dd88289486a99b0d4e7f29538965f5b98d1",
+      "relative_path": "memes/bonk/241-苍蝇拍伺候.gif",
+      "category": "bonk",
+      "caption": "绫华的「拍蝇」表情，用来表达「苍蝇拍伺候」（轻轻打闹）。",
+      "caption_status": "done",
+      "tags": [
+        "轻轻打闹",
+        "苍蝇拍伺候",
+        "拍蝇",
+        "斗图"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "e230a3c3084c84a566a9b7de77aa97a1cb5f0f120c709ced47461b7b5ebaebe8": {
+      "entry_id": "e230a3c3084c84a566a9b7de77aa97a1cb5f0f120c709ced47461b7b5ebaebe8",
+      "content_sha256": "c63744bf610e9db11458525f6c6dd1d2415254db10fbc3f434eba09d34e7edfe",
+      "relative_path": "memes/menace/066-撬棍警告.gif",
+      "category": "menace",
+      "caption": "绫华的「撬棍」表情，用来表达「撬棍警告」（黑化斗图）。",
+      "caption_status": "done",
+      "tags": [
+        "黑化斗图",
+        "撬棍警告",
+        "撬棍",
+        "斗图"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "a9b0c030b28271ab0d394539238e0968335bafbf21c25f3c332950a7836971c0": {
+      "entry_id": "a9b0c030b28271ab0d394539238e0968335bafbf21c25f3c332950a7836971c0",
+      "content_sha256": "1fc358385784c9f978196141625826fe1c95114511587e00e72d553083fa17fd",
+      "relative_path": "memes/menace/067-看我撬开它.gif",
+      "category": "menace",
+      "caption": "绫华的「撬棍」表情，用来表达「看我撬开它」（黑化斗图）。",
+      "caption_status": "done",
+      "tags": [
+        "黑化斗图",
+        "看我撬开它",
+        "撬棍",
+        "斗图"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "a72068349cdcbed1d5f06d41ceb33fbcd96e5bb3ae777e88ff645d080fb599c8": {
+      "entry_id": "a72068349cdcbed1d5f06d41ceb33fbcd96e5bb3ae777e88ff645d080fb599c8",
+      "content_sha256": "a8482cfa92abe6b4325532e4d4750248dd85767b8564fe265babfb3899c312da",
+      "relative_path": "memes/menace/068-我带着家伙来了.gif",
+      "category": "menace",
+      "caption": "绫华的「撬棍」表情，用来表达「我带着家伙来了」（黑化斗图）。",
+      "caption_status": "done",
+      "tags": [
+        "黑化斗图",
+        "我带着家伙来了",
+        "撬棍",
+        "斗图"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "a50b4b7ae6079463bb34c2a3912b6509d2779e90b54a28c24dcfee0c05efabca": {
+      "entry_id": "a50b4b7ae6079463bb34c2a3912b6509d2779e90b54a28c24dcfee0c05efabca",
+      "content_sha256": "ae664a4e6be18164564224e0f25755340138fa08c831adc50ca4dacef8018d6a",
+      "relative_path": "memes/menace/120-砰命中啦.gif",
+      "category": "menace",
+      "caption": "绫华的「枪」表情，用来表达「砰命中啦」（黑化斗图）。",
+      "caption_status": "done",
+      "tags": [
+        "黑化斗图",
+        "砰命中啦",
+        "枪",
+        "斗图"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "99e0188531ad8613bed46a23d40a7819da319fb2088b9cd06c80c759e618e3b8": {
+      "entry_id": "99e0188531ad8613bed46a23d40a7819da319fb2088b9cd06c80c759e618e3b8",
+      "content_sha256": "8ca2c874cbdd4ce71aa15403511dc3f8d1b7329e233d9096e67012390fbef49e",
+      "relative_path": "memes/menace/129-我刀呢.gif",
+      "category": "menace",
+      "caption": "绫华的「刀」表情，用来表达「我刀呢」（黑化斗图）。",
+      "caption_status": "done",
+      "tags": [
+        "黑化斗图",
+        "我刀呢",
+        "刀",
+        "斗图"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "8b57dc573dad245758b9e4e4a52143b1babc6d030a783e567e442da9e4406b34": {
+      "entry_id": "8b57dc573dad245758b9e4e4a52143b1babc6d030a783e567e442da9e4406b34",
+      "content_sha256": "d42687ae3b4f806d7045e6c17d74ff1fd627d27269833a57618914d8764bb8a7",
+      "relative_path": "memes/menace/130-笑着掏出小刀.gif",
+      "category": "menace",
+      "caption": "绫华的「刀」表情，用来表达「笑着掏出小刀」（黑化斗图）。",
+      "caption_status": "done",
+      "tags": [
+        "黑化斗图",
+        "笑着掏出小刀",
+        "刀",
+        "斗图"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "a8725ebc970cb425cd8510798e4e0714e8d0c87240146b544d57b834018482bd": {
+      "entry_id": "a8725ebc970cb425cd8510798e4e0714e8d0c87240146b544d57b834018482bd",
+      "content_sha256": "a3110037e291776694d410ef2b3f96ba1a7fc0b565e51e575897b161761136fb",
+      "relative_path": "memes/menace/195-黑化警告.gif",
+      "category": "menace",
+      "caption": "绫华的「捶打（病娇）」表情，用来表达「黑化警告」（黑化斗图）。",
+      "caption_status": "done",
+      "tags": [
+        "黑化斗图",
+        "黑化警告",
+        "捶打（病娇）",
+        "斗图"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "8f8547aa0beb9fc782a3fac7ca9366548bc1b9be6fd16f0d0dad9213baa635ca": {
+      "entry_id": "8f8547aa0beb9fc782a3fac7ca9366548bc1b9be6fd16f0d0dad9213baa635ca",
+      "content_sha256": "69980069c92e893c5a848df4884108d2dfb9f5901d5ee871140fdcd488757ee1",
+      "relative_path": "memes/stop/122-摇头拒绝.gif",
+      "category": "stop",
+      "caption": "绫华的「摇头」表情，用来表达「摇头拒绝」（拒绝叫停）。",
+      "caption_status": "done",
+      "tags": [
+        "拒绝叫停",
+        "摇头拒绝",
+        "摇头"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "7007cf3315b6a634c0fa2fd96a0ef00a093e49f472dd15b6b3ee98fecfcd74e1": {
+      "entry_id": "7007cf3315b6a634c0fa2fd96a0ef00a093e49f472dd15b6b3ee98fecfcd74e1",
+      "content_sha256": "4cddf83726e6821cd6a1335d83555ca3f8b867ea89398a4ababd73eb080d1182",
+      "relative_path": "memes/stop/234-停一下.gif",
+      "category": "stop",
+      "caption": "绫华的「停止」表情，用来表达「停一下」（拒绝叫停）。",
+      "caption_status": "done",
+      "tags": [
+        "拒绝叫停",
+        "停一下",
+        "停止"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "d22018cbe64764011a724790156ed154feecc0fd686f03e1a8796c1c7cbe9b75": {
+      "entry_id": "d22018cbe64764011a724790156ed154feecc0fd686f03e1a8796c1c7cbe9b75",
+      "content_sha256": "1a36a26e2c252378ff9f99c94f8b2ed67efaa5dbebe8be2c05e1e6b492988fcb",
+      "relative_path": "memes/mute/153-先静个音.gif",
+      "category": "mute",
+      "caption": "绫华的「静音」表情，用来表达「先静个音」（安静禁言）。",
+      "caption_status": "done",
+      "tags": [
+        "安静禁言",
+        "先静个音",
+        "静音"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "9aa2f714ec1ee581123e1f2dd5027612886eca7aae906abbebdd9293c750a265": {
+      "entry_id": "9aa2f714ec1ee581123e1f2dd5027612886eca7aae906abbebdd9293c750a265",
+      "content_sha256": "0d8ed867f188b3ed95ab52a7512c3a3a7f4634cd602a88679d834afa2244d0cb",
+      "relative_path": "memes/mute/154-麦给你关了.gif",
+      "category": "mute",
+      "caption": "绫华的「静音」表情，用来表达「麦给你关了」（安静禁言）。",
+      "caption_status": "done",
+      "tags": [
+        "安静禁言",
+        "麦给你关了",
+        "静音"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "ef649c8be49e2e1bf4fe2c75cb79cd47abac96471f438a874461eb85814f161c": {
+      "entry_id": "ef649c8be49e2e1bf4fe2c75cb79cd47abac96471f438a874461eb85814f161c",
+      "content_sha256": "c2a447fbed8bbcb1b658010d11deef713216db035878f263fbead1936fc2ab01",
+      "relative_path": "memes/mute/248-嘴巴贴封条.gif",
+      "category": "mute",
+      "caption": "绫华的「胶带」表情，用来表达「嘴巴贴封条」（安静禁言）。",
+      "caption_status": "done",
+      "tags": [
+        "安静禁言",
+        "嘴巴贴封条",
+        "胶带"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "62a761942911314469c832ddebe2c5d442e33793ae89be1577fd7a36d4e49b3f": {
+      "entry_id": "62a761942911314469c832ddebe2c5d442e33793ae89be1577fd7a36d4e49b3f",
+      "content_sha256": "ac0a39a3b6384ec1d5d00306d9afa272d4f314ec4ac4dab6b2dacb81bce75e2c",
+      "relative_path": "memes/sigh/159-我有点慌.gif",
+      "category": "sigh",
+      "caption": "绫华的「紧张」表情，用来表达「我有点慌」（紧张冒汗）。",
+      "caption_status": "done",
+      "tags": [
+        "紧张冒汗",
+        "我有点慌"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "1bee44c7a4d7954e7b209dcfa4a9ac31a6f817a2331fdbd5ad365b68ddba701b": {
+      "entry_id": "1bee44c7a4d7954e7b209dcfa4a9ac31a6f817a2331fdbd5ad365b68ddba701b",
+      "content_sha256": "38c8c0ca33e73f6775b04b5fe2ba6666d9a8902eac1a1f92e9532cd74a242b1e",
+      "relative_path": "memes/sigh/160-汗流浃背了.gif",
+      "category": "sigh",
+      "caption": "绫华的「紧张」表情，用来表达「汗流浃背了」（紧张冒汗）。",
+      "caption_status": "done",
+      "tags": [
+        "紧张冒汗",
+        "汗流浃背了"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "ef3d93fe42eabc2a8a4299f0194cd8935eefa10c1f098174e54b2cae60782d02": {
+      "entry_id": "ef3d93fe42eabc2a8a4299f0194cd8935eefa10c1f098174e54b2cae60782d02",
+      "content_sha256": "e66c4abe789ce138f6d5f9e30579c66b4ea89ced4e91f08ec6e372b552afdb68",
+      "relative_path": "memes/sigh/161-应该没被发现吧.gif",
+      "category": "sigh",
+      "caption": "绫华的「紧张」表情，用来表达「应该没被发现吧」（紧张冒汗）。",
+      "caption_status": "done",
+      "tags": [
+        "紧张冒汗",
+        "应该没被发现吧"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "4526df2c9cbf1551d74b569923e006632b089e8bc9fd8277d80bef41e71f729f": {
+      "entry_id": "4526df2c9cbf1551d74b569923e006632b089e8bc9fd8277d80bef41e71f729f",
+      "content_sha256": "36eb868475fad3bdbb3b9989955fb451f6a60cc4d2fe44360719c6ea8e27f7e1",
+      "relative_path": "memes/sigh/242-呃这.gif",
+      "category": "sigh",
+      "caption": "绫华的「汗」表情，用来表达「呃这」（紧张冒汗）。",
+      "caption_status": "done",
+      "tags": [
+        "紧张冒汗",
+        "呃这",
+        "汗",
+        "这很难评"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "f9732ce9cdedecddbcfaab38796bae136942f155fbdcf3649d02a054530e48a0": {
+      "entry_id": "f9732ce9cdedecddbcfaab38796bae136942f155fbdcf3649d02a054530e48a0",
+      "content_sha256": "ae4acce1117da5fc93738ca963f113c446682fd07cdba45aeba361de284c9af2",
+      "relative_path": "memes/sigh/243-擦把冷汗.gif",
+      "category": "sigh",
+      "caption": "绫华的「汗水(擦1)」表情，用来表达「擦把冷汗」（紧张冒汗）。",
+      "caption_status": "done",
+      "tags": [
+        "紧张冒汗",
+        "擦把冷汗",
+        "汗水(擦1)",
+        "这很难评"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "b7ca4b20793cbc381e10424ba390c44fd91114f837a919b128def576bbd5f157": {
+      "entry_id": "b7ca4b20793cbc381e10424ba390c44fd91114f837a919b128def576bbd5f157",
+      "content_sha256": "809580533a0fa692011c2dcce0ef5f19a4729a003a545a20692a5a0d05772dbe",
+      "relative_path": "memes/sigh/244-好险好险.gif",
+      "category": "sigh",
+      "caption": "绫华的「汗水(擦2)」表情，用来表达「好险好险」（紧张冒汗）。",
+      "caption_status": "done",
+      "tags": [
+        "紧张冒汗",
+        "好险好险",
+        "汗水(擦2)",
+        "这很难评"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "5da7cc50c0f59b10d1c61e3ad92ada5856bb8fce2b6d78c581aba840c8486d96": {
+      "entry_id": "5da7cc50c0f59b10d1c61e3ad92ada5856bb8fce2b6d78c581aba840c8486d96",
+      "content_sha256": "a7f5186687011c4f414ef795206088cef72098814bc7ec05ddd00807a37159d3",
+      "relative_path": "memes/sigh/208-瑟瑟发抖.gif",
+      "category": "sigh",
+      "caption": "绫华的「害怕」表情，用来表达「瑟瑟发抖」（紧张冒汗）。",
+      "caption_status": "done",
+      "tags": [
+        "紧张冒汗",
+        "瑟瑟发抖"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "70f14b9e401c8ea919f9faa476b15fc0153f56af6822e63547d114c45de98d6d": {
+      "entry_id": "70f14b9e401c8ea919f9faa476b15fc0153f56af6822e63547d114c45de98d6d",
+      "content_sha256": "3246ac01fb7198f08fb25d586620b4290622f339e17f4f62f1e04a2d0c511bcc",
+      "relative_path": "memes/sigh/209-别过来啊.gif",
+      "category": "sigh",
+      "caption": "绫华的「害怕」表情，用来表达「别过来啊」（紧张冒汗）。",
+      "caption_status": "done",
+      "tags": [
+        "紧张冒汗",
+        "别过来啊"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "58708b91a70fac7ed9efbc23d331b732c4484b8242be411e354f3c0d2c7483a5": {
+      "entry_id": "58708b91a70fac7ed9efbc23d331b732c4484b8242be411e354f3c0d2c7483a5",
+      "content_sha256": "30e826fa1ad7022461e5750ef395508a71c7968662391e2e31c7a04862f69dd0",
+      "relative_path": "memes/sigh/210-退退退.gif",
+      "category": "sigh",
+      "caption": "绫华的「害怕(十字架)」表情，用来表达「退退退」（紧张冒汗）。",
+      "caption_status": "done",
+      "tags": [
+        "紧张冒汗",
+        "退退退",
+        "害怕(十字架)"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "ca6a470cb8ff3203629680f482c68a3a6b739cb000874e8ff549cf4eff52b7bc": {
+      "entry_id": "ca6a470cb8ff3203629680f482c68a3a6b739cb000874e8ff549cf4eff52b7bc",
+      "content_sha256": "bf7800953a87655af6e44a9166239ca1fc2bdfec8600c8036bf901929636c1e1",
+      "relative_path": "memes/dislike/211-这波零分.gif",
+      "category": "dislike",
+      "caption": "绫华的「得分(0分)」表情，用来表达「这波零分」（反向差评）。",
+      "caption_status": "done",
+      "tags": [
+        "反向差评",
+        "这波零分",
+        "得分(0分)",
+        "这很难评"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "a59c9623e782680ee1e8506842710720f91fe7db58bd7adbc624ca490652473e": {
+      "entry_id": "a59c9623e782680ee1e8506842710720f91fe7db58bd7adbc624ca490652473e",
+      "content_sha256": "3fe06a76c19b158a1c0859b3ad818bd75813c1864c6dd90e0a7999a2dc7ca1d5",
+      "relative_path": "memes/dislike/260-反向点赞.gif",
+      "category": "dislike",
+      "caption": "绫华的「反向点赞」表情，用来表达「反向点赞」（反向差评）。",
+      "caption_status": "done",
+      "tags": [
+        "反向差评",
+        "反向点赞",
+        "这很难评",
+        "反讽"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "bf4d26a3db05ea5b46778f38875b57e86d69aac50c255cdcef6e006b9198efe3": {
+      "entry_id": "bf4d26a3db05ea5b46778f38875b57e86d69aac50c255cdcef6e006b9198efe3",
+      "content_sha256": "f007151d8b6a3cc0ac5b9dbc384a5269730b87ab37d34009b35c990477cb1b19",
+      "relative_path": "memes/fool/049-奶酪糊脸了.gif",
+      "category": "fool",
+      "caption": "绫华的「奶酪糊脸」表情，用来表达「奶酪糊脸了」（翻车自嘲）。",
+      "caption_status": "done",
+      "tags": [
+        "翻车自嘲",
+        "奶酪糊脸了",
+        "奶酪糊脸",
+        "小丑"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "662b5ccfc4e959dd198b2983c7c0bc808f3d182c7b80dc8f58bf75ccb3b40c84": {
+      "entry_id": "662b5ccfc4e959dd198b2983c7c0bc808f3d182c7b80dc8f58bf75ccb3b40c84",
+      "content_sha256": "e1d2ba604a7f4476ceaee34c81351c5adf2b5fe461de35979968c4b588b4aa27",
+      "relative_path": "memes/fool/054-小丑竟是我自己.gif",
+      "category": "fool",
+      "caption": "绫华的「小丑」表情，用来表达「小丑竟是我自己」（翻车自嘲）。",
+      "caption_status": "done",
+      "tags": [
+        "翻车自嘲",
+        "小丑竟是我自己",
+        "小丑",
+        "破防"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "6a8f5a1a3cbc89b02f95a0bcdf7818e86a74f37dff5853dcb7293a7333841e52": {
+      "entry_id": "6a8f5a1a3cbc89b02f95a0bcdf7818e86a74f37dff5853dcb7293a7333841e52",
+      "content_sha256": "faec1a68972125725b5289faaedffc742dfb7bd64d327d9911dd0a055df3b797",
+      "relative_path": "memes/fool/055-原来我才是乐子.gif",
+      "category": "fool",
+      "caption": "绫华的「小丑」表情，用来表达「原来我才是乐子」（翻车自嘲）。",
+      "caption_status": "done",
+      "tags": [
+        "翻车自嘲",
+        "原来我才是乐子",
+        "小丑"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "a015ab40327a0cc595b6913cfa52537bf619fce809f2dc3417264cb0e86d355c": {
+      "entry_id": "a015ab40327a0cc595b6913cfa52537bf619fce809f2dc3417264cb0e86d355c",
+      "content_sha256": "1a66cf9460c804dcdcad5b8cf88877b89ec775bd88b147a8f7d71b57c869ebb8",
+      "relative_path": "memes/fool/092-脑门写着呆.gif",
+      "category": "fool",
+      "caption": "绫华的「呆(贴纸)」表情，用来表达「脑门写着呆」（翻车自嘲）。",
+      "caption_status": "done",
+      "tags": [
+        "翻车自嘲",
+        "脑门写着呆",
+        "呆(贴纸)",
+        "小丑"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "6035c597299718fa49c293796dd101e7cc04bf98367f93f6c19e8eb5d3bfd63f": {
+      "entry_id": "6035c597299718fa49c293796dd101e7cc04bf98367f93f6c19e8eb5d3bfd63f",
+      "content_sha256": "2908eb607363a6d84bd6f2faf3db252380045bd641bb9c21bd1ecdfceb4feb97",
+      "relative_path": "memes/fool/093-我可真是个天才.gif",
+      "category": "fool",
+      "caption": "绫华的「呆(贴纸)」表情，用来表达「我可真是个天才」（翻车自嘲）。",
+      "caption_status": "done",
+      "tags": [
+        "翻车自嘲",
+        "我可真是个天才",
+        "呆(贴纸)",
+        "小丑"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "7d8ebee71a4c09a92a0e7dd1d24de185f5706bbd9f7de78e2be72ba6cbe0cb6f": {
+      "entry_id": "7d8ebee71a4c09a92a0e7dd1d24de185f5706bbd9f7de78e2be72ba6cbe0cb6f",
+      "content_sha256": "6c17b38fda64dba4727f4fb12ce5d98693f5799b70cb25a070a58e16a8185315",
+      "relative_path": "memes/fool/094-这题我不会.gif",
+      "category": "fool",
+      "caption": "绫华的「呆(贴纸)」表情，用来表达「这题我不会」（翻车自嘲）。",
+      "caption_status": "done",
+      "tags": [
+        "翻车自嘲",
+        "这题我不会",
+        "呆(贴纸)",
+        "小丑"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "30d31b95b72dfbe3b3b023d39bb09af2e72d1fc4360ba681f5b6eff9d9e0368b": {
+      "entry_id": "30d31b95b72dfbe3b3b023d39bb09af2e72d1fc4360ba681f5b6eff9d9e0368b",
+      "content_sha256": "e4aeefc854db1fe83c643b4cd18692931659ab5b1a5effa9eb4afc1bf67fa67f",
+      "relative_path": "memes/fool/111-被拖鞋制裁.gif",
+      "category": "fool",
+      "caption": "绫华的「被击中(拖鞋)」表情，用来表达「被拖鞋制裁」（翻车自嘲）。",
+      "caption_status": "done",
+      "tags": [
+        "翻车自嘲",
+        "被拖鞋制裁",
+        "被击中(拖鞋)",
+        "小丑"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "cd2c9e04590d1805a3522c08b991341ac1a49223851c7e38a42aa886a09af545": {
+      "entry_id": "cd2c9e04590d1805a3522c08b991341ac1a49223851c7e38a42aa886a09af545",
+      "content_sha256": "6db070b9a51ab96b84ed69378fdc44ea1fb102053837abbb6e50f340f54ba9aa",
+      "relative_path": "memes/fool/262-把自己扔了.gif",
+      "category": "fool",
+      "caption": "绫华的「垃圾桶」表情，用来表达「把自己扔了」（翻车自嘲）。",
+      "caption_status": "done",
+      "tags": [
+        "翻车自嘲",
+        "把自己扔了",
+        "垃圾桶",
+        "小丑"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "45f6b7f790d5c92e7e0ac54a4e5e423119d95a7b81d6f2eef7dd270792ba92d9": {
+      "entry_id": "45f6b7f790d5c92e7e0ac54a4e5e423119d95a7b81d6f2eef7dd270792ba92d9",
+      "content_sha256": "451c64d5f9c0936cc9eb8991dfd17bf388ad1b4ccd71954ce0f23413a791b82a",
+      "relative_path": "memes/fool/263-垃圾桶是我家.gif",
+      "category": "fool",
+      "caption": "绫华的「TrashTuber 闲置」表情，用来表达「垃圾桶是我家」（翻车自嘲）。",
+      "caption_status": "done",
+      "tags": [
+        "翻车自嘲",
+        "垃圾桶是我家",
+        "TrashTuber 闲置",
+        "小丑"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "e7a17c4f356a74ff9fefbc57360429a004482563c19ee93c0939d8c9f5b246bc": {
+      "entry_id": "e7a17c4f356a74ff9fefbc57360429a004482563c19ee93c0939d8c9f5b246bc",
+      "content_sha256": "da3e3a5d5c9fff30418ffa3b81375bc667d25d09ecebc1c2a827a5021dffa524",
+      "relative_path": "memes/fool/264-废物也要发言.gif",
+      "category": "fool",
+      "caption": "绫华的「TrashTuber 说话」表情，用来表达「废物也要发言」（翻车自嘲）。",
+      "caption_status": "done",
+      "tags": [
+        "翻车自嘲",
+        "废物也要发言",
+        "TrashTuber 说话",
+        "小丑"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "da38caebf3ab0c092baaeb62d79c247a7e260e2c909da1597b17fe7d42f02cca": {
+      "entry_id": "da38caebf3ab0c092baaeb62d79c247a7e260e2c909da1597b17fe7d42f02cca",
+      "content_sha256": "46ac85cfcf3ed1689520bb3686261f49bf90d60ebcb7e9ff698c6d89cbfb8c0c",
+      "relative_path": "memes/fool/265-来自垃圾桶的忠告.gif",
+      "category": "fool",
+      "caption": "绫华的「TrashTuber 说教」表情，用来表达「来自垃圾桶的忠告」（翻车自嘲）。",
+      "caption_status": "done",
+      "tags": [
+        "翻车自嘲",
+        "来自垃圾桶的忠告",
+        "TrashTuber 说教",
+        "小丑"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "f45c1058ad25f7898b08ff855f522998b051617bab9f6c598990dedb885df166": {
+      "entry_id": "f45c1058ad25f7898b08ff855f522998b051617bab9f6c598990dedb885df166",
+      "content_sha256": "1baa96c8c33f3e28b167bab16e9ece90880ef04f9215d2388a1f7c751ea9b491",
+      "relative_path": "memes/jail/127-又来坐牢了.gif",
+      "category": "jail",
+      "caption": "绫华的「坐牢」表情，用来表达「又来坐牢了」（坐牢受困）。",
+      "caption_status": "done",
+      "tags": [
+        "坐牢受困",
+        "又来坐牢了",
+        "坐牢",
+        "小丑",
+        "破防"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "46fd8f561756a39f835a58dae80616cf04311cc2638e10cc378b5b926e39b633": {
+      "entry_id": "46fd8f561756a39f835a58dae80616cf04311cc2638e10cc378b5b926e39b633",
+      "content_sha256": "80771a6c1ac786127640cd1d9695077a064675efca9c39993f0aa57125d6ff75",
+      "relative_path": "memes/jail/128-放我出去.gif",
+      "category": "jail",
+      "caption": "绫华的「坐牢」表情，用来表达「放我出去」（坐牢受困）。",
+      "caption_status": "done",
+      "tags": [
+        "坐牢受困",
+        "放我出去",
+        "坐牢",
+        "小丑"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "9b5d1e2f7c4d25fecc1747e4c09654ac84ca8648d9d0ae34486b5fc684ae0f2e": {
+      "entry_id": "9b5d1e2f7c4d25fecc1747e4c09654ac84ca8648d9d0ae34486b5fc684ae0f2e",
+      "content_sha256": "f879f2b5a0ec7f2ee66c8e75e074296c4b81a61bfc5ee54245668fabd0a31c81",
+      "relative_path": "memes/fine/103-火烧眉毛了.gif",
+      "category": "fine",
+      "caption": "绫华的「烧」表情，用来表达「火烧眉毛了」（强装镇定）。",
+      "caption_status": "done",
+      "tags": [
+        "强装镇定",
+        "火烧眉毛了",
+        "烧",
+        "嘴硬",
+        "摆烂",
+        "This is fine"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "cca63b2a2515dc860ab4ac627fcc360feb2ad4ee50a34aec85ccefe128ef763d": {
+      "entry_id": "cca63b2a2515dc860ab4ac627fcc360feb2ad4ee50a34aec85ccefe128ef763d",
+      "content_sha256": "6110fcba3b7424eb2ad0fad688a0c67c7009bcc41aa4132145cac6fb24553242",
+      "relative_path": "memes/fine/104-事情开始失控.gif",
+      "category": "fine",
+      "caption": "绫华的「烧」表情，用来表达「事情开始失控」（强装镇定）。",
+      "caption_status": "done",
+      "tags": [
+        "强装镇定",
+        "事情开始失控",
+        "烧",
+        "嘴硬",
+        "摆烂",
+        "This is fine"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "f21e403c383949b5764e64f7d7b5fa4cbed64ea377390c864464478da814ab6e": {
+      "entry_id": "f21e403c383949b5764e64f7d7b5fa4cbed64ea377390c864464478da814ab6e",
+      "content_sha256": "72455a7a0f790119cce6c037a389038697aed43551d25ded972948f277c32aa1",
+      "relative_path": "memes/fine/254-一切都好.gif",
+      "category": "fine",
+      "caption": "绫华的「一切都好」表情，用来表达「一切都好」（强装镇定）。",
+      "caption_status": "done",
+      "tags": [
+        "强装镇定",
+        "一切都好",
+        "嘴硬",
+        "摆烂",
+        "This is fine"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "96ee6bf70ca44841805b99a3ec8ddacab00509a11f71a22f9518162f347d91be": {
+      "entry_id": "96ee6bf70ca44841805b99a3ec8ddacab00509a11f71a22f9518162f347d91be",
+      "content_sha256": "ae783a6d364a8b82cf35e672c7e2ee8874ecd42b9c6e651a3b54dced9bc359fd",
+      "relative_path": "memes/fine/255-没事我很冷静.gif",
+      "category": "fine",
+      "caption": "绫华的「一切都好」表情，用来表达「没事我很冷静」（强装镇定）。",
+      "caption_status": "done",
+      "tags": [
+        "强装镇定",
+        "没事我很冷静",
+        "一切都好",
+        "嘴硬",
+        "摆烂",
+        "This is fine"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "fd72fb9192b072b8410f2e0e9470b863cf42b0d8b228a1f35d74bf6d9a2d6208": {
+      "entry_id": "fd72fb9192b072b8410f2e0e9470b863cf42b0d8b228a1f35d74bf6d9a2d6208",
+      "content_sha256": "9ec92553b5531b14fecbfa8990dfa6cb203875c3366f4990621ed5ea59b10433",
+      "relative_path": "memes/fine/256-问题不大吧.gif",
+      "category": "fine",
+      "caption": "绫华的「一切都好」表情，用来表达「问题不大吧」（强装镇定）。",
+      "caption_status": "done",
+      "tags": [
+        "强装镇定",
+        "问题不大吧",
+        "一切都好",
+        "嘴硬",
+        "摆烂",
+        "This is fine"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "12a7149e7a838a5a8a7f0ae97ca88b83274cdb42f22d73fee3615b11cdad3fb9": {
+      "entry_id": "12a7149e7a838a5a8a7f0ae97ca88b83274cdb42f22d73fee3615b11cdad3fb9",
+      "content_sha256": "6c31e4d9d672322c23ffe897b410891d9c7be1effb0e1c7b2a8392985ddfe910",
+      "relative_path": "memes/fine/257-别慌先喝茶.gif",
+      "category": "fine",
+      "caption": "绫华的「一切都好」表情，用来表达「别慌先喝茶」（强装镇定）。",
+      "caption_status": "done",
+      "tags": [
+        "强装镇定",
+        "别慌先喝茶",
+        "一切都好",
+        "嘴硬",
+        "摆烂",
+        "This is fine"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "a6403e4087e4591d18e616bd584d0c7f87b296713436e1b52e18f2550d1c0336": {
+      "entry_id": "a6403e4087e4591d18e616bd584d0c7f87b296713436e1b52e18f2550d1c0336",
+      "content_sha256": "6ed843a2482c45fc09c5808daeeada26bb2c2c96eab142a129f9e1e02b4ca310",
+      "relative_path": "memes/fine/258-外面怎么这么热.gif",
+      "category": "fine",
+      "caption": "绫华的「一切都好」表情，用来表达「外面怎么这么热」（强装镇定）。",
+      "caption_status": "done",
+      "tags": [
+        "强装镇定",
+        "外面怎么这么热",
+        "一切都好",
+        "嘴硬",
+        "摆烂",
+        "This is fine"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "13f6fe21008b09420225ab3d884b4ca6a8d578aef62311e73c8e547dcc872cbe": {
+      "entry_id": "13f6fe21008b09420225ab3d884b4ca6a8d578aef62311e73c8e547dcc872cbe",
+      "content_sha256": "3b829c77fa39ac90f742ac10be706877e11161d8bfba877672d50b6c694f65d6",
+      "relative_path": "memes/fine/259-我真的没事.gif",
+      "category": "fine",
+      "caption": "绫华的「一切都好」表情，用来表达「我真的没事」（强装镇定）。",
+      "caption_status": "done",
+      "tags": [
+        "强装镇定",
+        "我真的没事",
+        "一切都好",
+        "嘴硬",
+        "摆烂",
+        "This is fine"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "27c9032daeed5bb5afb83facdcc51bfbd35026481feb8a2bb51bdddef375c699": {
+      "entry_id": "27c9032daeed5bb5afb83facdcc51bfbd35026481feb8a2bb51bdddef375c699",
+      "content_sha256": "eb3a72c9742045bae8ba7f983dc16419cbab5b1713ef795293ffa0b36a7d6094",
+      "relative_path": "memes/surprised/102-等等什么.gif",
+      "category": "surprised",
+      "caption": "绫华的「叹号」表情，用来表达「等等什么」（突然震惊）。",
+      "caption_status": "done",
+      "tags": [
+        "突然震惊",
+        "等等什么",
+        "叹号"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "ed7e1e1f9ca9db7f3dba7a36031a9505f7d39ef7e956ad0314449b5bc0f07b19": {
+      "entry_id": "ed7e1e1f9ca9db7f3dba7a36031a9505f7d39ef7e956ad0314449b5bc0f07b19",
+      "content_sha256": "40a2e0001a58aca5951c992460b86deef77c3b1fa4535928b21c92d83ca4c918",
+      "relative_path": "memes/surprised/107-被钻石砸中.gif",
+      "category": "surprised",
+      "caption": "绫华的「被击中(Bits)」表情，用来表达「被钻石砸中」（突然震惊）。",
+      "caption_status": "done",
+      "tags": [
+        "突然震惊",
+        "被钻石砸中",
+        "被击中(Bits)"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "1866fb6278997e86711f89224013f195d4970abac295772e81bd7a8afaa04619": {
+      "entry_id": "1866fb6278997e86711f89224013f195d4970abac295772e81bd7a8afaa04619",
+      "content_sha256": "e9c8dbc83a4e3785ba7ea46934ee187f4023d6ffb5b58bcc8deac3f4d593f482",
+      "relative_path": "memes/surprised/108-硬币砸过来了.gif",
+      "category": "surprised",
+      "caption": "绫华的「被击中(硬币)」表情，用来表达「硬币砸过来了」（突然震惊）。",
+      "caption_status": "done",
+      "tags": [
+        "突然震惊",
+        "硬币砸过来了",
+        "被击中(硬币)"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "70d4889d7a14276d3d1e0aaed5edb12529a3d28264fe7609c9000d770486e56f": {
+      "entry_id": "70d4889d7a14276d3d1e0aaed5edb12529a3d28264fe7609c9000d770486e56f",
+      "content_sha256": "fa43267ebe684626d08f228b1fa2794327af8b891fcbb84a3c156443f2dd6290",
+      "relative_path": "memes/surprised/109-猝不及防被砸.gif",
+      "category": "surprised",
+      "caption": "绫华的「被击中(自定义)」表情，用来表达「猝不及防被砸」（突然震惊）。",
+      "caption_status": "done",
+      "tags": [
+        "突然震惊",
+        "猝不及防被砸",
+        "被击中(自定义)"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "76361f41ac8bcd9b81f264e46581eae29dccb54b607ff131c7a892db5a639ce3": {
+      "entry_id": "76361f41ac8bcd9b81f264e46581eae29dccb54b607ff131c7a892db5a639ce3",
+      "content_sha256": "537906704f65e845ac294e1dac2137918eef4ca31a977d76a484bc03f4ab89f1",
+      "relative_path": "memes/surprised/201-反转了.gif",
+      "category": "surprised",
+      "caption": "绫华的「反转」表情，用来表达「反转了」（突然震惊）。",
+      "caption_status": "done",
+      "tags": [
+        "突然震惊",
+        "反转了",
+        "反转"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "1c572c2e2dff7e08e635db06c9e59eb0b3b1da430a8a7e7ca20247056bbb7da7": {
+      "entry_id": "1c572c2e2dff7e08e635db06c9e59eb0b3b1da430a8a7e7ca20247056bbb7da7",
+      "content_sha256": "84f22be5c9c0fee0a5d718926e29502a9502957fd253fa1c6b1ebfe8a87d3f37",
+      "relative_path": "memes/surprised/240-吓我一跳.gif",
+      "category": "surprised",
+      "caption": "绫华的「惊吓」表情，用来表达「吓我一跳」（突然震惊）。",
+      "caption_status": "done",
+      "tags": [
+        "突然震惊",
+        "吓我一跳",
+        "惊吓"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "f53e9f3311ca99adb57b7c99aa15785db0daff0ee618fef4c53ffacadb37aeea": {
+      "entry_id": "f53e9f3311ca99adb57b7c99aa15785db0daff0ee618fef4c53ffacadb37aeea",
+      "content_sha256": "adc06d6dbae951724777844bcb5c5911f4c6a49faa5857a55d3e8cf80da17ac0",
+      "relative_path": "memes/confused/079-给我绕晕了.gif",
+      "category": "confused",
+      "caption": "绫华的「头晕」表情，用来表达「给我绕晕了」（疑惑发懵）。",
+      "caption_status": "done",
+      "tags": [
+        "疑惑发懵",
+        "给我绕晕了",
+        "头晕",
+        "硬控",
+        "没听懂"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "2f544efc6590dd1d8db21712434d50bbdc56256c25efe7baef8406831f43a268": {
+      "entry_id": "2f544efc6590dd1d8db21712434d50bbdc56256c25efe7baef8406831f43a268",
+      "content_sha256": "5618788c029791595709a2f74fed24dddcb4d3d05696eec2e17829da259c45ab",
+      "relative_path": "memes/confused/089-啊.gif",
+      "category": "confused",
+      "caption": "绫华的「呆」表情，用来表达「啊」（疑惑发懵）。",
+      "caption_status": "done",
+      "tags": [
+        "疑惑发懵",
+        "啊",
+        "呆",
+        "硬控",
+        "没听懂"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "bff00bf0405be2b10bb137f249e521a371418a9db75ba436209d3f051ed13f81": {
+      "entry_id": "bff00bf0405be2b10bb137f249e521a371418a9db75ba436209d3f051ed13f81",
+      "content_sha256": "735e7c79cd3a0ddefed9a33b350df0cc37b051fd9be26379d5f5c50007ad64bc",
+      "relative_path": "memes/confused/090-我是谁我在哪.gif",
+      "category": "confused",
+      "caption": "绫华的「呆」表情，用来表达「我是谁我在哪」（疑惑发懵）。",
+      "caption_status": "done",
+      "tags": [
+        "疑惑发懵",
+        "我是谁我在哪",
+        "呆",
+        "硬控",
+        "没听懂"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "3595c9e702013f6367ed32be9b80f62c79fd5e72027dd22c6df6aa2c96a63efe": {
+      "entry_id": "3595c9e702013f6367ed32be9b80f62c79fd5e72027dd22c6df6aa2c96a63efe",
+      "content_sha256": "f14f3ac43d274031dccbc7f0b6c05f8dd054ad40efe81b69f1355116c26d033d",
+      "relative_path": "memes/confused/091-听傻了.gif",
+      "category": "confused",
+      "caption": "绫华的「呆」表情，用来表达「听傻了」（疑惑发懵）。",
+      "caption_status": "done",
+      "tags": [
+        "疑惑发懵",
+        "听傻了",
+        "呆",
+        "硬控",
+        "没听懂"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "de5b4d0505d255ad044cca43dccc78744bcc17aff8d2297d444232a2918775fe": {
+      "entry_id": "de5b4d0505d255ad044cca43dccc78744bcc17aff8d2297d444232a2918775fe",
+      "content_sha256": "68da02018614f0a430320d47f4d387db0ecfa027b5f54441b88d540025c04bdd",
+      "relative_path": "memes/confused/196-你在说啥.gif",
+      "category": "confused",
+      "caption": "绫华的「问号」表情，用来表达「你在说啥」（疑惑发懵）。",
+      "caption_status": "done",
+      "tags": [
+        "疑惑发懵",
+        "你在说啥",
+        "问号",
+        "硬控",
+        "没听懂"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "e3a01e6440ed712961710fccfed8f6379e88d79b58f2cabb9615ecd0145ea474": {
+      "entry_id": "e3a01e6440ed712961710fccfed8f6379e88d79b58f2cabb9615ecd0145ea474",
+      "content_sha256": "2534958bc6b45e269d22c7b34b31cd9136b8fa325831debc0aa282a32189fd35",
+      "relative_path": "memes/confused/246-瞪大眼睛等后续.gif",
+      "category": "confused",
+      "caption": "绫华瞪大眼睛，双手放在脸旁，用来表达「瞪大眼睛等后续」（疑惑发懵）。",
+      "caption_status": "done",
+      "tags": [
+        "疑惑发懵",
+        "瞪大眼睛等后续",
+        "雨刮器尾巴",
+        "玩梗",
+        "单帧"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "a0e8c7ecbb865a4fc5859cdcb38ded540a487154accd1b4db6ee5ceac06cad74": {
+      "entry_id": "a0e8c7ecbb865a4fc5859cdcb38ded540a487154accd1b4db6ee5ceac06cad74",
+      "content_sha256": "c37763b35cdba858a5582a34efe8fa394647b6c23774032e2504c390c18f6b5f",
+      "relative_path": "memes/cpu/138-喝一口再加载.gif",
+      "category": "cpu",
+      "caption": "绫华的「加载(茶·咖啡杯)」表情，用来表达「喝一口再加载」（大脑加载）。",
+      "caption_status": "done",
+      "tags": [
+        "大脑加载",
+        "喝一口再加载",
+        "加载(茶·咖啡杯)",
+        "卡住",
+        "宕机"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "db7f98900f674230494ecd86b4e64163b740f718da7035ed3b6386bdaac09734": {
+      "entry_id": "db7f98900f674230494ecd86b4e64163b740f718da7035ed3b6386bdaac09734",
+      "content_sha256": "13e6de77806e6aecdef028e0d668ded5f3427c55b44cab84fa2afddb8e8f7def",
+      "relative_path": "memes/cpu/139-脑子缓冲中.gif",
+      "category": "cpu",
+      "caption": "绫华的「加载(马克杯)」表情，用来表达「脑子缓冲中」（大脑加载）。",
+      "caption_status": "done",
+      "tags": [
+        "大脑加载",
+        "脑子缓冲中",
+        "加载(马克杯)",
+        "卡住",
+        "宕机"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "d3bf7f4e7478128a012c1b21fd130c3a0afa1c8f4a2914b48de481a7a6da3318": {
+      "entry_id": "d3bf7f4e7478128a012c1b21fd130c3a0afa1c8f4a2914b48de481a7a6da3318",
+      "content_sha256": "3ce18f8d39c7ee1107ca9692d2f242b411bb2673a0e393b82326268e62f822c8",
+      "relative_path": "memes/cpu/140-加载到睡着.gif",
+      "category": "cpu",
+      "caption": "绫华的「加载(睡觉)」表情，用来表达「加载到睡着」（大脑加载）。",
+      "caption_status": "done",
+      "tags": [
+        "大脑加载",
+        "加载到睡着",
+        "加载(睡觉)",
+        "卡住",
+        "宕机"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "45e2bee7296f6872d4645c85b000f90cd124a08a5112bbd6e7600568c7b99533": {
+      "entry_id": "45e2bee7296f6872d4645c85b000f90cd124a08a5112bbd6e7600568c7b99533",
+      "content_sha256": "be950db5e5c201143866a56b1d5a65b145783d56ef6ca66afdc4767acecc8736",
+      "relative_path": "memes/cpu/174-大脑正在重启.gif",
+      "category": "cpu",
+      "caption": "绫华的「PNGTuber 加载中」表情，用来表达「大脑正在重启」（大脑加载）。",
+      "caption_status": "done",
+      "tags": [
+        "大脑加载",
+        "大脑正在重启",
+        "PNGTuber 加载中",
+        "卡住",
+        "宕机"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "58b2e56ba3815e20a5155ca27f6e4c6c1682e3d202563f5bfc1c54d3a02afd17": {
+      "entry_id": "58b2e56ba3815e20a5155ca27f6e4c6c1682e3d202563f5bfc1c54d3a02afd17",
+      "content_sha256": "5839b55aee202335afe790e1df5a4101df27efad5f7fca59bb48fb4e0f9ee0bf",
+      "relative_path": "memes/cpu/235-绫华已停止工作.gif",
+      "category": "cpu",
+      "caption": "绫华的「停止工作」表情，用来表达「绫华已停止工作」（大脑加载）。",
+      "caption_status": "done",
+      "tags": [
+        "大脑加载",
+        "绫华已停止工作",
+        "停止工作",
+        "卡住",
+        "宕机"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "492cd922136dc0ae1d31d32030bd336e8a5e47a7bb66f07b7fdfdd8ba3dbd64b": {
+      "entry_id": "492cd922136dc0ae1d31d32030bd336e8a5e47a7bb66f07b7fdfdd8ba3dbd64b",
+      "content_sha256": "34cd00fab1864a3af3fb927158f7858c2a4d8bc9354923139ddabdcd612130e1",
+      "relative_path": "memes/chill/058-裹紧小被子.gif",
+      "category": "chill",
+      "caption": "绫华的「舒适（茶·咖啡杯 闲置）」表情，用来表达「裹紧小被子」（悠闲放空）。",
+      "caption_status": "done",
+      "tags": [
+        "悠闲放空",
+        "裹紧小被子",
+        "舒适（茶·咖啡杯 闲置）",
+        "松弛感"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "0c53b55f0233724c954d6b712f4959d6f402b2a99eba9da758cb855f49236504": {
+      "entry_id": "0c53b55f0233724c954d6b712f4959d6f402b2a99eba9da758cb855f49236504",
+      "content_sha256": "5abea1fc47e7b0b2968e91a52e63ff66609933f169541a65253c4d47bbf1d00f",
+      "relative_path": "memes/chill/063-抱着杯子发呆.gif",
+      "category": "chill",
+      "caption": "绫华的「舒适（马克杯 闲置）」表情，用来表达「抱着杯子发呆」（悠闲放空）。",
+      "caption_status": "done",
+      "tags": [
+        "悠闲放空",
+        "抱着杯子发呆",
+        "舒适（马克杯 闲置）",
+        "松弛感"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "4259d794c5caf823dad56b18f5033981f91476eafa881a66438861de0bc230f5": {
+      "entry_id": "4259d794c5caf823dad56b18f5033981f91476eafa881a66438861de0bc230f5",
+      "content_sha256": "50a89304f1f038a97d8d0161669fb3f7343a1cc022304ab285877e45ff447850",
+      "relative_path": "memes/chill/100-吹吹风好舒服.gif",
+      "category": "chill",
+      "caption": "绫华的「电风扇」表情，用来表达「吹吹风好舒服」（悠闲放空）。",
+      "caption_status": "done",
+      "tags": [
+        "悠闲放空",
+        "吹吹风好舒服",
+        "电风扇",
+        "松弛感"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "6f8be273dc131a81ec63e7babbb8747833923206e145f1034cd6eb80bb531e76": {
+      "entry_id": "6f8be273dc131a81ec63e7babbb8747833923206e145f1034cd6eb80bb531e76",
+      "content_sha256": "d0fd3fa4b275ad8d15be6540dc3f4f6347c1c4518d5d0198f373677b05f475b2",
+      "relative_path": "memes/chill/101-风扇续命.gif",
+      "category": "chill",
+      "caption": "绫华的「电风扇」表情，用来表达「风扇续命」（悠闲放空）。",
+      "caption_status": "done",
+      "tags": [
+        "悠闲放空",
+        "风扇续命",
+        "电风扇",
+        "松弛感"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "618d88baa2f59cefdb5520d5b9380086ed77c254b1e85f0c11c22f7ebfd2dd5e": {
+      "entry_id": "618d88baa2f59cefdb5520d5b9380086ed77c254b1e85f0c11c22f7ebfd2dd5e",
+      "content_sha256": "97dc9ab70a73d4baeafbc73c6ed2395883ffd13ae9f7762784616569f28f604e",
+      "relative_path": "memes/chill/249-来杯茶.gif",
+      "category": "chill",
+      "caption": "绫华的「茶」表情，用来表达「来杯茶」（悠闲放空）。",
+      "caption_status": "done",
+      "tags": [
+        "悠闲放空",
+        "来杯茶",
+        "茶",
+        "松弛感"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "3d7f6effe6c5cb8147246955734f0315177e22f30380638f9e194297326f4e20": {
+      "entry_id": "3d7f6effe6c5cb8147246955734f0315177e22f30380638f9e194297326f4e20",
+      "content_sha256": "a07ed6ea82faf8844645ac550c7dfa4351003326a43dc1a2d320eaf446c81e80",
+      "relative_path": "memes/chill/250-闭眼品茶.gif",
+      "category": "chill",
+      "caption": "绫华的「茶」表情，用来表达「闭眼品茶」（悠闲放空）。",
+      "caption_status": "done",
+      "tags": [
+        "悠闲放空",
+        "闭眼品茶",
+        "茶",
+        "松弛感"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "4b2fc36ecac26993b26bf4bef15e60308ddc71ad6cdae5a124a942c3a3569e5e": {
+      "entry_id": "4b2fc36ecac26993b26bf4bef15e60308ddc71ad6cdae5a124a942c3a3569e5e",
+      "content_sha256": "b2319904b0e21654cc8eee44d06254a0530054c1798173516972fd9e13576e17",
+      "relative_path": "memes/chill/251-喝茶真快乐.gif",
+      "category": "chill",
+      "caption": "绫华的「茶」表情，用来表达「喝茶真快乐」（悠闲放空）。",
+      "caption_status": "done",
+      "tags": [
+        "悠闲放空",
+        "喝茶真快乐",
+        "茶",
+        "松弛感"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "f4be96f326fc7056630ba40e1231f9f9f5c670671c5396a0f28e6f59b98e9607": {
+      "entry_id": "f4be96f326fc7056630ba40e1231f9f9f5c670671c5396a0f28e6f59b98e9607",
+      "content_sha256": "4692d55756a71abc5e89ec881c8cb8eb183762e06409e6330dc191979ad09bf6",
+      "relative_path": "memes/eat/009-自带筷子来了.gif",
+      "category": "eat",
+      "caption": "绫华的「到达(拿筷子)」表情，用来表达「自带筷子来了」（吃喝补给）。",
+      "caption_status": "done",
+      "tags": [
+        "吃喝补给",
+        "自带筷子来了",
+        "到达(拿筷子)"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "66603645e21e0cf4915e9d92975c812d2caae7df0ab3fa424a9f6e2dda6a6ac6": {
+      "entry_id": "66603645e21e0cf4915e9d92975c812d2caae7df0ab3fa424a9f6e2dda6a6ac6",
+      "content_sha256": "d1ee7a50df5ed17bedd2d1ddb1f2a0411d572d05b22b62e76c305cc62be85ae1",
+      "relative_path": "memes/eat/010-勺子准备好了.gif",
+      "category": "eat",
+      "caption": "绫华的「到达(拿勺子)」表情，用来表达「勺子准备好了」（吃喝补给）。",
+      "caption_status": "done",
+      "tags": [
+        "吃喝补给",
+        "勺子准备好了",
+        "到达(拿勺子)"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "0e43447d7a66e664cf66c3da9c0baa2dc968d6f9b11bda9b654e8156a3d98d2f": {
+      "entry_id": "0e43447d7a66e664cf66c3da9c0baa2dc968d6f9b11bda9b654e8156a3d98d2f",
+      "content_sha256": "03ffdcd36df59690b6fab7b96f1477151f68d39f9a61b9da25bafe8c758663c5",
+      "relative_path": "memes/eat/061-窝着吃饼干.gif",
+      "category": "eat",
+      "caption": "绫华的「舒适（姜饼）」表情，用来表达「窝着吃饼干」（吃喝补给）。",
+      "caption_status": "done",
+      "tags": [
+        "吃喝补给",
+        "窝着吃饼干",
+        "舒适（姜饼）",
+        "松弛感"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "47affa6e7c167e57547f12554c606d052bf31257f5c728904abbcdf4b2c9dcac": {
+      "entry_id": "47affa6e7c167e57547f12554c606d052bf31257f5c728904abbcdf4b2c9dcac",
+      "content_sha256": "92404c3bc3a088ef0cbe0cf186325d2450652641dea2d6907619a43feb9b5536",
+      "relative_path": "memes/eat/087-开饭了吗.gif",
+      "category": "eat",
+      "caption": "绫华的「馋(筷子)」表情，用来表达「开饭了吗」（吃喝补给）。",
+      "caption_status": "done",
+      "tags": [
+        "吃喝补给",
+        "开饭了吗",
+        "馋(筷子)"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "344e6c1577c171ed7ede524c199768638a6dd4958c1bc3627435c364ed393739": {
+      "entry_id": "344e6c1577c171ed7ede524c199768638a6dd4958c1bc3627435c364ed393739",
+      "content_sha256": "4db7e5fce5976c86197be65351c1186971d2f48d1303e484a2645230f60a17c6",
+      "relative_path": "memes/eat/088-刀叉已就位.gif",
+      "category": "eat",
+      "caption": "绫华的「馋(刀叉)」表情，用来表达「刀叉已就位」（吃喝补给）。",
+      "caption_status": "done",
+      "tags": [
+        "吃喝补给",
+        "刀叉已就位",
+        "馋(刀叉)"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "cee9fa6c89e2863ecefe09080a3fd4d8f41794181b69147bc879b4e9c42771e6": {
+      "entry_id": "cee9fa6c89e2863ecefe09080a3fd4d8f41794181b69147bc879b4e9c42771e6",
+      "content_sha256": "5d449ae177cbc50b0defb9b18fb8e148f8bb70e23b2b6e7614c67f3a6253f1db",
+      "relative_path": "memes/eat/096-来个甜甜圈.gif",
+      "category": "eat",
+      "caption": "绫华的「吃(甜甜圈)」表情，用来表达「来个甜甜圈」（吃喝补给）。",
+      "caption_status": "done",
+      "tags": [
+        "吃喝补给",
+        "来个甜甜圈",
+        "吃(甜甜圈)"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "8ade61067f1b2333998f057325034c1350fcf45917fa88ba1f44755b5111f9d9": {
+      "entry_id": "8ade61067f1b2333998f057325034c1350fcf45917fa88ba1f44755b5111f9d9",
+      "content_sha256": "2ea00210d7a3e7df9e872cc0ad5d4abf1f6f1a2ad96348844548346c971c819f",
+      "relative_path": "memes/eat/097-咬一口姜饼.gif",
+      "category": "eat",
+      "caption": "绫华的「吃（姜饼）」表情，用来表达「咬一口姜饼」（吃喝补给）。",
+      "caption_status": "done",
+      "tags": [
+        "吃喝补给",
+        "咬一口姜饼",
+        "吃（姜饼）"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "211f9d769055f4d276d9401ab4113b08ea65e0de435127891f23ab3d3fed39be": {
+      "entry_id": "211f9d769055f4d276d9401ab4113b08ea65e0de435127891f23ab3d3fed39be",
+      "content_sha256": "561121a967600d8c0568fdbef083e58af3361b67db562b6d659abea0d229f60b",
+      "relative_path": "memes/eat/134-冰淇淋真香.gif",
+      "category": "eat",
+      "caption": "绫华的「舔(冰淇淋)」表情，用来表达「冰淇淋真香」（吃喝补给）。",
+      "caption_status": "done",
+      "tags": [
+        "吃喝补给",
+        "冰淇淋真香",
+        "舔(冰淇淋)"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "1e99d6b45682a9e71c803e0c56a5555ea4e33967785b0bec44b7cdee87447022": {
+      "entry_id": "1e99d6b45682a9e71c803e0c56a5555ea4e33967785b0bec44b7cdee87447022",
+      "content_sha256": "718fe995e43c8bb0221d4fba9113348ece3b2552957ebdcc0676583d11b05d2f",
+      "relative_path": "memes/eat/135-来根冰棍.gif",
+      "category": "eat",
+      "caption": "绫华的「舔(棒冰)」表情，用来表达「来根冰棍」（吃喝补给）。",
+      "caption_status": "done",
+      "tags": [
+        "吃喝补给",
+        "来根冰棍",
+        "舔(棒冰)"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "8598b7145934ee7f946abdbbe75dd51dc82b33ecb5e1da13139d47a88e53ea0d": {
+      "entry_id": "8598b7145934ee7f946abdbbe75dd51dc82b33ecb5e1da13139d47a88e53ea0d",
+      "content_sha256": "c4150897f720c6bf21dd094a775ce973c1deca6cc7362f4255fed5a246e77768",
+      "relative_path": "memes/eat/083-吨吨吨.gif",
+      "category": "eat",
+      "caption": "绫华的「喝(饮料杯)」表情，用来表达「吨吨吨」（吃喝补给）。",
+      "caption_status": "done",
+      "tags": [
+        "吃喝补给",
+        "吨吨吨",
+        "喝(饮料杯)"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "d739a9c9d75d73ce68ba76ee9d8cc30ac8388e83942db75442c45027c08d0a45": {
+      "entry_id": "d739a9c9d75d73ce68ba76ee9d8cc30ac8388e83942db75442c45027c08d0a45",
+      "content_sha256": "2d4b2fe60d24231afc4ff65225f22c9f97a7eed3919a4e046e166aa536530835",
+      "relative_path": "memes/eat/084-来罐能量饮料.gif",
+      "category": "eat",
+      "caption": "绫华的「饮料(能量饮料1)」表情，用来表达「来罐能量饮料」（吃喝补给）。",
+      "caption_status": "done",
+      "tags": [
+        "吃喝补给",
+        "来罐能量饮料",
+        "饮料(能量饮料1)"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "d7c71b3d99347b1ad92fa85262cc8e15fba073e9bd75e1ae06f15c7b9b78c15a": {
+      "entry_id": "d7c71b3d99347b1ad92fa85262cc8e15fba073e9bd75e1ae06f15c7b9b78c15a",
+      "content_sha256": "95343cd3908555fec6c46e698068cc51ca8850de113f12806601590b1505e875",
+      "relative_path": "memes/eat/085-再续一口.gif",
+      "category": "eat",
+      "caption": "绫华的「饮料(能量饮料2)」表情，用来表达「再续一口」（吃喝补给）。",
+      "caption_status": "done",
+      "tags": [
+        "吃喝补给",
+        "再续一口",
+        "饮料(能量饮料2)"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "04559ba80ab9befcc1b3a36688bcdc55244016d3ba887597f78796f954d10969": {
+      "entry_id": "04559ba80ab9befcc1b3a36688bcdc55244016d3ba887597f78796f954d10969",
+      "content_sha256": "9c45fa867d87faf6e0429614480652aa98fcf300f92be1ee14629019918dbe0e",
+      "relative_path": "memes/eat/124-被迫补水.gif",
+      "category": "eat",
+      "caption": "绫华的「补水」表情，用来表达「被迫补水」（吃喝补给）。",
+      "caption_status": "done",
+      "tags": [
+        "吃喝补给",
+        "被迫补水",
+        "补水",
+        "玩梗"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "1572de84141586bb4d150967534ba5e3ac556bd882efccf794f5fb8a39968add": {
+      "entry_id": "1572de84141586bb4d150967534ba5e3ac556bd882efccf794f5fb8a39968add",
+      "content_sha256": "93abbe72ece765a2a5220eba27b6bde83378d19738937225d20263a6c96319d6",
+      "relative_path": "memes/see/098-搬好小板凳看戏.gif",
+      "category": "see",
+      "caption": "绫华的「吃(爆米花)」表情，用来表达「搬好小板凳看戏」（吃瓜围观）。",
+      "caption_status": "done",
+      "tags": [
+        "吃瓜围观",
+        "搬好小板凳看戏",
+        "吃(爆米花)",
+        "围观",
+        "看戏"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "6cc4d0da25c797ef2783ae8d479bdc01ecda769b47e21cff0733c3d33ab56038": {
+      "entry_id": "6cc4d0da25c797ef2783ae8d479bdc01ecda769b47e21cff0733c3d33ab56038",
+      "content_sha256": "e321c96a140a370771b86b7432e1506a08e0f175d4d73f5b34a4e582c9450494",
+      "relative_path": "memes/see/099-前排吃瓜.gif",
+      "category": "see",
+      "caption": "绫华的「吃(西瓜)」表情，用来表达「前排吃瓜」（吃瓜围观）。",
+      "caption_status": "done",
+      "tags": [
+        "吃瓜围观",
+        "前排吃瓜",
+        "吃(西瓜)",
+        "围观",
+        "有瓜吗"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "982b95febf7a8b90d979817c1eb7d85eec001341c4f90ac378acf3e77729b97a": {
+      "entry_id": "982b95febf7a8b90d979817c1eb7d85eec001341c4f90ac378acf3e77729b97a",
+      "content_sha256": "df87b5e690f6ca183d893c0ae4b38ca1b813d38ab37af7f0ec965cf9f81dffc2",
+      "relative_path": "memes/capture/038-截图留证.gif",
+      "category": "capture",
+      "caption": "绫华的「抓拍(手机)」表情，用来表达「截图留证」（抓拍留证）。",
+      "caption_status": "done",
+      "tags": [
+        "抓拍留证",
+        "截图留证",
+        "抓拍(手机)",
+        "围观"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "a6ed3aaf022aeebe2f6d21e3e9e690e314d4d4a18a5800ce5f65a628edf51248": {
+      "entry_id": "a6ed3aaf022aeebe2f6d21e3e9e690e314d4d4a18a5800ce5f65a628edf51248",
+      "content_sha256": "883807bd569eec803c43c11d5e0fa2e72c50ed92573dc82d1cffcbe185a0b8d4",
+      "relative_path": "memes/capture/039-名场面已录下.gif",
+      "category": "capture",
+      "caption": "绫华的「抓拍(摄像机)」表情，用来表达「名场面已录下」（抓拍留证）。",
+      "caption_status": "done",
+      "tags": [
+        "抓拍留证",
+        "名场面已录下",
+        "抓拍(摄像机)",
+        "围观"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "fc1f2a8d485381d3fb6a8cdaa6ec52d6067a6207cb81f1927666697b0e8f93cf": {
+      "entry_id": "fc1f2a8d485381d3fb6a8cdaa6ec52d6067a6207cb81f1927666697b0e8f93cf",
+      "content_sha256": "e9e7eb71498abf9a8c5610cef8252129a1f9f6848c936a90ef5d1997be761d0f",
+      "relative_path": "memes/givemoney/037-刷我的卡.gif",
+      "category": "givemoney",
+      "caption": "绫华的「刷卡」表情，用来表达「刷我的卡」（豪气买单）。",
+      "caption_status": "done",
+      "tags": [
+        "豪气买单",
+        "刷我的卡",
+        "刷卡"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "9954d6cc2108f5530b61fb057f8ab047808694804e95a3b75ea5b5ab2aa0c409": {
+      "entry_id": "9954d6cc2108f5530b61fb057f8ab047808694804e95a3b75ea5b5ab2aa0c409",
+      "content_sha256": "ebc3acd1f7e0776f98310ff9ac4cf1ef8ce72479434b4bf49616ba391894678c",
+      "relative_path": "memes/givemoney/149-有钱任性.gif",
+      "category": "givemoney",
+      "caption": "绫华的「钱」表情，用来表达「有钱任性」（豪气买单）。",
+      "caption_status": "done",
+      "tags": [
+        "豪气买单",
+        "有钱任性",
+        "钱"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "8548a2f498d7b4be35ceb1efec59f7200cca38c94df7cbe9f8f381f63b6a263c": {
+      "entry_id": "8548a2f498d7b4be35ceb1efec59f7200cca38c94df7cbe9f8f381f63b6a263c",
+      "content_sha256": "c4fb63c41971536db66baf85f56971f07e1accdb22953d5fb1166a5c9c4ba8e3",
+      "relative_path": "memes/givemoney/247-拿走我的钱.gif",
+      "category": "givemoney",
+      "caption": "绫华的「拿走我的钱」表情，用来表达「拿走我的钱」（豪气买单）。",
+      "caption_status": "done",
+      "tags": [
+        "豪气买单",
+        "拿走我的钱"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "a0f1d106789306d0f4913410b2ac34c4795eb01a5b0b5802db7cc427e15a2288": {
+      "entry_id": "a0f1d106789306d0f4913410b2ac34c4795eb01a5b0b5802db7cc427e15a2288",
+      "content_sha256": "8f56fe2958432ed7f4d8b327978d020179bb8e5c265939ed5f20bd36bf137bbc",
+      "relative_path": "memes/poor/179-钱袋空空.gif",
+      "category": "poor",
+      "caption": "绫华的「穷（钱袋 1）」表情，用来表达「钱袋空空」（钱包空空）。",
+      "caption_status": "done",
+      "tags": [
+        "钱包空空",
+        "钱袋空空",
+        "穷（钱袋 1）"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "8893402c56118558010ca3c2543459c178a3711d013b001c3d28c805b2a8df06": {
+      "entry_id": "8893402c56118558010ca3c2543459c178a3711d013b001c3d28c805b2a8df06",
+      "content_sha256": "06ec1888ffb43db698c88e5a556ff324bd697a6d2f75cc9988a552169ff24e10",
+      "relative_path": "memes/poor/180-最后一点家底.gif",
+      "category": "poor",
+      "caption": "绫华的「穷（钱袋 2）」表情，用来表达「最后一点家底」（钱包空空）。",
+      "caption_status": "done",
+      "tags": [
+        "钱包空空",
+        "最后一点家底",
+        "穷（钱袋 2）"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "3add40725fb9400a766df09181aa36ba1c2742a30174b965b6cb167acf3a49da": {
+      "entry_id": "3add40725fb9400a766df09181aa36ba1c2742a30174b965b6cb167acf3a49da",
+      "content_sha256": "245d5cd455dfd41227166c41eb86f4af16d107f7db06caa1cada2c127fc48f11",
+      "relative_path": "memes/poor/181-打开钱包看看.gif",
+      "category": "poor",
+      "caption": "绫华的「穷（钱包 1）」表情，用来表达「打开钱包看看」（钱包空空）。",
+      "caption_status": "done",
+      "tags": [
+        "钱包空空",
+        "打开钱包看看",
+        "穷（钱包 1）"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "0d35fd9718f91967b65f4255f1e9720d480e2ee583955776a2c4fa564a6d9844": {
+      "entry_id": "0d35fd9718f91967b65f4255f1e9720d480e2ee583955776a2c4fa564a6d9844",
+      "content_sha256": "f059ca44e9638c9c1e1574d89f9be287eac36f092a2786813939d89dcfe0a645",
+      "relative_path": "memes/poor/182-这个月吃土.gif",
+      "category": "poor",
+      "caption": "绫华的「穷（钱包 2）」表情，用来表达「这个月吃土」（钱包空空）。",
+      "caption_status": "done",
+      "tags": [
+        "钱包空空",
+        "这个月吃土",
+        "穷（钱包 2）"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "cd43beb32b8783a0fd78d88869eb2f3536c02dc6f4a40361218c78bbe3d12075": {
+      "entry_id": "cd43beb32b8783a0fd78d88869eb2f3536c02dc6f4a40361218c78bbe3d12075",
+      "content_sha256": "381c28e7b6108d65846ae044968a7545f49f566fb6ce438d82191e142cf711eb",
+      "relative_path": "memes/askmoney/155-求投喂一点米.gif",
+      "category": "askmoney",
+      "caption": "绫华的「要米」表情，用来表达「求投喂一点米」（讨要投喂）。",
+      "caption_status": "done",
+      "tags": [
+        "讨要投喂",
+        "求投喂一点米",
+        "要米",
+        "乞讨"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "b1902767f806a8190422f0848cac7ffd64cd91bc3957ab825609f744888ec2d0": {
+      "entry_id": "b1902767f806a8190422f0848cac7ffd64cd91bc3957ab825609f744888ec2d0",
+      "content_sha256": "3817f2b30cf22577688ef48e7ced900bd26427d0c875c8f7b08061bc9cb60ac6",
+      "relative_path": "memes/redpacket/199-红包拿来.gif",
+      "category": "redpacket",
+      "caption": "绫华的「红包」表情，用来表达「红包拿来」（红包互动）。",
+      "caption_status": "done",
+      "tags": [
+        "红包互动",
+        "红包拿来"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "f2079533d2fb9504fd9f640bd6306c56a461f43217188a1858b0b65a01d7fbb4": {
+      "entry_id": "f2079533d2fb9504fd9f640bd6306c56a461f43217188a1858b0b65a01d7fbb4",
+      "content_sha256": "796c9894a632cc9ffac2ae4a59f6cc6a3955278b61cab6fedf0d867da7999cca",
+      "relative_path": "memes/redpacket/200-恭喜发财.gif",
+      "category": "redpacket",
+      "caption": "绫华的「红包」表情，用来表达「恭喜发财」（红包互动）。",
+      "caption_status": "done",
+      "tags": [
+        "红包互动",
+        "恭喜发财"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "8b016be657e9ff538a0c0380641cd12e9553f83a0559a319bcd0fb9e6fa658be": {
+      "entry_id": "8b016be657e9ff538a0c0380641cd12e9553f83a0559a319bcd0fb9e6fa658be",
+      "content_sha256": "a2c03eafc51cb09891a074e39fdde0a51a96e3300a9ad836129c2d5129f686ad",
+      "relative_path": "memes/work/269-正在输入中.gif",
+      "category": "work",
+      "caption": "绫华的「打字(普通)」表情，用来表达「正在输入中」（工作学习）。",
+      "caption_status": "done",
+      "tags": [
+        "工作学习",
+        "正在输入中",
+        "打字(普通)",
+        "打工人"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "a1b8235f6600849e43003e32c2057180a260a221af6912a4e0887aba064b53da": {
+      "entry_id": "a1b8235f6600849e43003e32c2057180a260a221af6912a4e0887aba064b53da",
+      "content_sha256": "fa3377f77cc26df43f164f3b58b83eb8574fa12cfa048bdd675ad09b6fe12d1a",
+      "relative_path": "memes/work/275-努力搬砖.gif",
+      "category": "work",
+      "caption": "绫华的「工作(普通)」表情，用来表达「努力搬砖」（工作学习）。",
+      "caption_status": "done",
+      "tags": [
+        "工作学习",
+        "努力搬砖",
+        "工作(普通)",
+        "打工人"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "e85c34724c699d670843e95d9e094090fe26f5b417f198c83e474926d7305fa5": {
+      "entry_id": "e85c34724c699d670843e95d9e094090fe26f5b417f198c83e474926d7305fa5",
+      "content_sha256": "6a889cf69b080df65d9f4063cfefe2a5ca6a015404a91a5dc02bd0fae23b698d",
+      "relative_path": "memes/work/030-认真读书.gif",
+      "category": "work",
+      "caption": "绫华的「书(阅读)」表情，用来表达「认真读书」（工作学习）。",
+      "caption_status": "done",
+      "tags": [
+        "工作学习",
+        "认真读书",
+        "书(阅读)",
+        "打工人"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "4e9b0a8f0bbd9162b8b7e910e7bb4549fbfae92c964cffe262bafbbd920391f2": {
+      "entry_id": "4e9b0a8f0bbd9162b8b7e910e7bb4549fbfae92c964cffe262bafbbd920391f2",
+      "content_sha256": "1fb45abba6d394b2041b2ea24a4dc39f8febc6b9e961f8221581520036cc1f3f",
+      "relative_path": "memes/work/163-记在小本本上.gif",
+      "category": "work",
+      "caption": "绫华的「记录」表情，用来表达「记在小本本上」（工作学习）。",
+      "caption_status": "done",
+      "tags": [
+        "工作学习",
+        "记在小本本上",
+        "记录",
+        "打工人"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "fc3cff242486a5217e4c318721bcb7f3cf243bfca788afdb1ceaf1b6b0a15751": {
+      "entry_id": "fc3cff242486a5217e4c318721bcb7f3cf243bfca788afdb1ceaf1b6b0a15751",
+      "content_sha256": "501d1148bbcc97fb4f32355369dfb621f7c5e98ca9a272866da5d1fb6fa3264b",
+      "relative_path": "memes/work/164-这条划重点.gif",
+      "category": "work",
+      "caption": "绫华的「记录」表情，用来表达「这条划重点」（工作学习）。",
+      "caption_status": "done",
+      "tags": [
+        "工作学习",
+        "这条划重点",
+        "记录",
+        "打工人"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "da90b4400e7b26237a66f24d24e9301b92cfa51925a75401c7b438ffa222380d": {
+      "entry_id": "da90b4400e7b26237a66f24d24e9301b92cfa51925a75401c7b438ffa222380d",
+      "content_sha256": "1c9d1b05f177116671cbb73aeb96a56f167fb65976a3631f34581b4dc61dd67e",
+      "relative_path": "memes/overtime/267-怒敲键盘.gif",
+      "category": "overtime",
+      "caption": "绫华的「打字(生气)」表情，用来表达「怒敲键盘」（打工崩溃）。",
+      "caption_status": "done",
+      "tags": [
+        "打工崩溃",
+        "怒敲键盘",
+        "打字(生气)",
+        "打工人"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "0e524861fdc8f8de6fc15a4b8c67f0cf580fe0f6b54b37812c02a747ecbb49f5": {
+      "entry_id": "0e524861fdc8f8de6fc15a4b8c67f0cf580fe0f6b54b37812c02a747ecbb49f5",
+      "content_sha256": "ad5f6828fe20bd433d91b0e3d23956e047856574e207513f9ceaef45223e713f",
+      "relative_path": "memes/overtime/268-删了重写.gif",
+      "category": "overtime",
+      "caption": "绫华的「打字(恼怒)」表情，用来表达「删了重写」（打工崩溃）。",
+      "caption_status": "done",
+      "tags": [
+        "打工崩溃",
+        "删了重写",
+        "打字(恼怒)",
+        "打工人"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "9992ec6426bbc822b707f6c3b01617e9c177c4fb91321db656221aef4add46f6": {
+      "entry_id": "9992ec6426bbc822b707f6c3b01617e9c177c4fb91321db656221aef4add46f6",
+      "content_sha256": "3950cc3b09fe1d6c96aabd90ae51f489e5e4a6e811af50a2bded77daa6dd9c3f",
+      "relative_path": "memes/overtime/273-这班非上不可吗.gif",
+      "category": "overtime",
+      "caption": "绫华的「工作(生气)」表情，用来表达「这班非上不可吗」（打工崩溃）。",
+      "caption_status": "done",
+      "tags": [
+        "打工崩溃",
+        "这班非上不可吗",
+        "工作(生气)",
+        "打工人"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "7f8f190a4e67f19691f165f761a241c51a002f8ddeaaa2ad5f2d09eec37bcd7b": {
+      "entry_id": "7f8f190a4e67f19691f165f761a241c51a002f8ddeaaa2ad5f2d09eec37bcd7b",
+      "content_sha256": "b29dd710411a2d1ffb566aa6b736f07fe733150329f83b7a016d42900aa5ca31",
+      "relative_path": "memes/overtime/274-工位补觉.gif",
+      "category": "overtime",
+      "caption": "绫华的「工作(小睡)」表情，用来表达「工位补觉」（打工崩溃）。",
+      "caption_status": "done",
+      "tags": [
+        "打工崩溃",
+        "工位补觉",
+        "工作(小睡)",
+        "打工人"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "67d08f560a863eee3c6a8d0293024d1db0c3d3dd786b5eb5c30ace0b4024253f": {
+      "entry_id": "67d08f560a863eee3c6a8d0293024d1db0c3d3dd786b5eb5c30ace0b4024253f",
+      "content_sha256": "053f551c52c6c1e45e5782ff88f09e9c0cf3e7139968d5a1b3227adcc582b99c",
+      "relative_path": "memes/overtime/276-一身班味.gif",
+      "category": "overtime",
+      "caption": "绫华的「工作(疲倦)」表情，用来表达「一身班味」（打工崩溃）。",
+      "caption_status": "done",
+      "tags": [
+        "打工崩溃",
+        "一身班味",
+        "工作(疲倦)",
+        "打工人",
+        "加班"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "d07f94ed8cfc8e470d2ebb794f606d20ba6bfda2c9792067a1e9940751a27e60": {
+      "entry_id": "d07f94ed8cfc8e470d2ebb794f606d20ba6bfda2c9792067a1e9940751a27e60",
+      "content_sha256": "69dc0a926543736e60b89af601e91a0e754f645c1888a43bd89e6d7670743225",
+      "relative_path": "memes/slack/165-带薪蹲坑.gif",
+      "category": "slack",
+      "caption": "绫华的「带薪拉屎(简单模式)」表情，用来表达「带薪蹲坑」（带薪蹲坑）。",
+      "caption_status": "done",
+      "tags": [
+        "带薪蹲坑",
+        "带薪拉屎(简单模式)",
+        "打工人",
+        "摸鱼"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "68141ef8f42bf095d2a87b8a119667c608c005055d8f2022178e732d8afc0779": {
+      "entry_id": "68141ef8f42bf095d2a87b8a119667c608c005055d8f2022178e732d8afc0779",
+      "content_sha256": "dbab3655bf53e65ec5a18c7ab116b4c47b92e437cd97f6fc8c48a49a9bb88fdc",
+      "relative_path": "memes/slack/166-打工人的艰难时刻.gif",
+      "category": "slack",
+      "caption": "绫华的「带薪拉屎(困难模式)」表情，用来表达「打工人的艰难时刻」（带薪蹲坑）。",
+      "caption_status": "done",
+      "tags": [
+        "带薪蹲坑",
+        "打工人的艰难时刻",
+        "带薪拉屎(困难模式)",
+        "打工人",
+        "摸鱼"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "a10310c06128269d145f25663647cff199a8bf91d9907e498cb04c5b0e77c848": {
+      "entry_id": "a10310c06128269d145f25663647cff199a8bf91d9907e498cb04c5b0e77c848",
+      "content_sha256": "3d34ef390493958909443ebc6b95411632d12ac603b1e952f1a9f26b2e101652",
+      "relative_path": "memes/art/080-甲方又要改稿.gif",
+      "category": "art",
+      "caption": "绫华的「画画(生气)」表情，用来表达「甲方又要改稿」（手工创作）。",
+      "caption_status": "done",
+      "tags": [
+        "手工创作",
+        "甲方又要改稿",
+        "画画(生气)",
+        "打工人"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "5ad37c498487883760dfed19ef15edbdff3b4a74a85d36f8270e97717cb75f9f": {
+      "entry_id": "5ad37c498487883760dfed19ef15edbdff3b4a74a85d36f8270e97717cb75f9f",
+      "content_sha256": "60d3c2dbcd6ff183d2210a109c436c70c3c020779f5c3bfe4afc1e133d90a27d",
+      "relative_path": "memes/art/081-正在画了.gif",
+      "category": "art",
+      "caption": "绫华的「画画(普通)」表情，用来表达「正在画了」（手工创作）。",
+      "caption_status": "done",
+      "tags": [
+        "手工创作",
+        "正在画了",
+        "画画(普通)",
+        "打工人"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "291a22ea6d26ae0bbd75ca2b289cee91f302333f8f2ef194f67816c7e7d04822": {
+      "entry_id": "291a22ea6d26ae0bbd75ca2b289cee91f302333f8f2ef194f67816c7e7d04822",
+      "content_sha256": "88d7af0162d735cf5dde1b363d1f350d161ac7075af3ed674a7d63c227cbea21",
+      "relative_path": "memes/art/082-画到没电.gif",
+      "category": "art",
+      "caption": "绫华的「画画(疲惫)」表情，用来表达「画到没电」（手工创作）。",
+      "caption_status": "done",
+      "tags": [
+        "手工创作",
+        "画到没电",
+        "画画(疲惫)",
+        "打工人"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "0cc0a6c7285bb48593d789804c83f0af822e0dfdd3763ba02dd4e9e4f959df6c": {
+      "entry_id": "0cc0a6c7285bb48593d789804c83f0af822e0dfdd3763ba02dd4e9e4f959df6c",
+      "content_sha256": "0a63c4200690a4ed4322b7245475d251af5db43cfe183113ef801f5ba6f73fc7",
+      "relative_path": "memes/art/245-画板开工.gif",
+      "category": "art",
+      "caption": "绫华的「画板」表情，用来表达「画板开工」（手工创作）。",
+      "caption_status": "done",
+      "tags": [
+        "手工创作",
+        "画板开工",
+        "画板",
+        "打工人"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "696e2817128ce73a939ad82e8f2182c4e339f9f5717da41abb4d4259664cb3db": {
+      "entry_id": "696e2817128ce73a939ad82e8f2182c4e339f9f5717da41abb4d4259664cb3db",
+      "content_sha256": "b2d7cc0257084deadf353ae5b5424d87c4e9cb157f0e8d6cfdd7aca77a9d7e9a",
+      "relative_path": "memes/art/072-剪一下素材.gif",
+      "category": "art",
+      "caption": "绫华的「切(剪刀)」表情，用来表达「剪一下素材」（手工创作）。",
+      "caption_status": "done",
+      "tags": [
+        "手工创作",
+        "剪一下素材",
+        "切(剪刀)",
+        "打工人"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "f1b2a45fc6d729efbb5e11bcab708d291953a8374fa2768ef485658e865c7344": {
+      "entry_id": "f1b2a45fc6d729efbb5e11bcab708d291953a8374fa2768ef485658e865c7344",
+      "content_sha256": "f5d497871d5577ba26754ef5121b65b49e24d7d8981d38464861aa686276c573",
+      "relative_path": "memes/clean/032-扫扫地.gif",
+      "category": "clean",
+      "caption": "绫华的「扫帚」表情，用来表达「扫扫地」（打扫卫生）。",
+      "caption_status": "done",
+      "tags": [
+        "打扫卫生",
+        "扫扫地",
+        "扫帚",
+        "打工人"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "62c2ae3bef2fcc26196f6a2ec2388e52a916982eb3781ac6ee46755fc9c298c5": {
+      "entry_id": "62c2ae3bef2fcc26196f6a2ec2388e52a916982eb3781ac6ee46755fc9c298c5",
+      "content_sha256": "599d9d8bf2c908d8d10444eeb0123dc6c03d8cf1d0bf9839a31d02a874fc0749",
+      "relative_path": "memes/clean/053-大扫除开始.gif",
+      "category": "clean",
+      "caption": "绫华的「打扫」表情，用来表达「大扫除开始」（打扫卫生）。",
+      "caption_status": "done",
+      "tags": [
+        "打扫卫生",
+        "大扫除开始",
+        "打扫",
+        "打工人"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "cdff2f29b0306cf149596e8380f8d43f76b671a0ef7077b5a4e135ea5d43c2b0": {
+      "entry_id": "cdff2f29b0306cf149596e8380f8d43f76b671a0ef7077b5a4e135ea5d43c2b0",
+      "content_sha256": "c1d810e96a044d83c13b31166dc9d5e7d6f91503e758e9a63f77832e866f1ef6",
+      "relative_path": "memes/think/033-逮到一只虫.gif",
+      "category": "think",
+      "caption": "绫华的「Bug」表情，用来表达「逮到一只虫」（思考点子）。",
+      "caption_status": "done",
+      "tags": [
+        "思考点子",
+        "逮到一只虫",
+        "Bug",
+        "调试"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "6d6fd595ed504475828a7496224026e5b361f405b59b5155ceb13babfa6bad9d": {
+      "entry_id": "6d6fd595ed504475828a7496224026e5b361f405b59b5155ceb13babfa6bad9d",
+      "content_sha256": "b2833d291ac5a2b9c20dc871c4daae65b023ad5bc43069ec78f191117c988a04",
+      "relative_path": "memes/think/126-有办法了.gif",
+      "category": "think",
+      "caption": "绫华的「主意」表情，用来表达「有办法了」（思考点子）。",
+      "caption_status": "done",
+      "tags": [
+        "思考点子",
+        "有办法了",
+        "主意"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "1da07d81efe77aebf087557d65beb11b17bc61880b759146748d80914bfe1d35": {
+      "entry_id": "1da07d81efe77aebf087557d65beb11b17bc61880b759146748d80914bfe1d35",
+      "content_sha256": "ea7e6ee716847a59bec8b7c833ff1fd800d9ff5d1f5a1434a4035f7bdf327f50",
+      "relative_path": "memes/think/252-我悟了.gif",
+      "category": "think",
+      "caption": "绫华的「思考(自信地)」表情，用来表达「我悟了」（思考点子）。",
+      "caption_status": "done",
+      "tags": [
+        "思考点子",
+        "我悟了",
+        "思考(自信地)"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "16d8cdebaa701587362bc072da8c198bf0ff1fcd8475753c3971a1d9b47059e5": {
+      "entry_id": "16d8cdebaa701587362bc072da8c198bf0ff1fcd8475753c3971a1d9b47059e5",
+      "content_sha256": "d6dd7ec3bb00bc8eedff1df58962231dedc26691b2e7b5ed8dc1953501e2e028",
+      "relative_path": "memes/think/253-让我想想.gif",
+      "category": "think",
+      "caption": "绫华的「思考(认真地)」表情，用来表达「让我想想」（思考点子）。",
+      "caption_status": "done",
+      "tags": [
+        "思考点子",
+        "让我想想",
+        "思考(认真地)"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "125eba85852f932cc25de0745b1d94fb8aaa823320ca2c1687534e2f9a9a6b8f": {
+      "entry_id": "125eba85852f932cc25de0745b1d94fb8aaa823320ca2c1687534e2f9a9a6b8f",
+      "content_sha256": "1f0b8f93253989d91fbcfbfa52e178074535670d17e0dcb0980db9635e225ee8",
+      "relative_path": "memes/magic/040-让我施个法.gif",
+      "category": "magic",
+      "caption": "绫华的「锅(魔法 1)」表情，用来表达「让我施个法」（施法炼丹）。",
+      "caption_status": "done",
+      "tags": [
+        "施法炼丹",
+        "让我施个法",
+        "锅(魔法 1)"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "9534aba98919117893c0e4f3a4ea3f428fd89414c9cafce8cf6e32992c09f2fe": {
+      "entry_id": "9534aba98919117893c0e4f3a4ea3f428fd89414c9cafce8cf6e32992c09f2fe",
+      "content_sha256": "024590caaa0449036e63f33e3d8b51eee0153908496dc0550e061ca35327d1ae",
+      "relative_path": "memes/magic/041-神秘配方.gif",
+      "category": "magic",
+      "caption": "绫华的「锅(魔法 2)」表情，用来表达「神秘配方」（施法炼丹）。",
+      "caption_status": "done",
+      "tags": [
+        "施法炼丹",
+        "神秘配方",
+        "锅(魔法 2)"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "4ab2ed0c72f76d291a5413bdb4e243988291cbb650e11454efe6fa41fd5a946a": {
+      "entry_id": "4ab2ed0c72f76d291a5413bdb4e243988291cbb650e11454efe6fa41fd5a946a",
+      "content_sha256": "b4b493278eb4182fd5ef595b266309467366afb00058c6f43eb683a1c431e6fb",
+      "relative_path": "memes/magic/042-搅拌一下.gif",
+      "category": "magic",
+      "caption": "绫华的「锅(搅拌 1)」表情，用来表达「搅拌一下」（施法炼丹）。",
+      "caption_status": "done",
+      "tags": [
+        "施法炼丹",
+        "搅拌一下",
+        "锅(搅拌 1)"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "7bebe88e3daaa12d4f3985c4070222736d624a9d35a3f0802a36819e9e3ec1ca": {
+      "entry_id": "7bebe88e3daaa12d4f3985c4070222736d624a9d35a3f0802a36819e9e3ec1ca",
+      "content_sha256": "32b2e6307c5e9a988558dfb684ebbcc685ec0c75deef90bb80d1184041a1acf7",
+      "relative_path": "memes/magic/043-正在炼丹.gif",
+      "category": "magic",
+      "caption": "绫华的「锅(搅拌 2)」表情，用来表达「正在炼丹」（施法炼丹）。",
+      "caption_status": "done",
+      "tags": [
+        "施法炼丹",
+        "正在炼丹",
+        "锅(搅拌 2)"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "c4f9fddab6e6bee7ed37a980ee3520a8c7cbbf9f51b91ba877afb99f61b93634": {
+      "entry_id": "c4f9fddab6e6bee7ed37a980ee3520a8c7cbbf9f51b91ba877afb99f61b93634",
+      "content_sha256": "0bd7f79e01e443c64309c7193519d885682e9c27683b8d3b4cc6e8e1f8d72480",
+      "relative_path": "memes/magic/125-你已经困了.gif",
+      "category": "magic",
+      "caption": "绫华的「催眠」表情，用来表达「你已经困了」（施法炼丹）。",
+      "caption_status": "done",
+      "tags": [
+        "施法炼丹",
+        "你已经困了",
+        "催眠"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "22b4926c221bc8c31566c36c289e80845813c5ae3dffcc6b540114f1dc30b426": {
+      "entry_id": "22b4926c221bc8c31566c36c289e80845813c5ae3dffcc6b540114f1dc30b426",
+      "content_sha256": "df7aa64177e268d7bdaf960eee559ef0ee9b7c71177885bbd4f94cc8f583f43a",
+      "relative_path": "memes/magic/147-变个魔术.gif",
+      "category": "magic",
+      "caption": "绫华的「魔法」表情，用来表达「变个魔术」（施法炼丹）。",
+      "caption_status": "done",
+      "tags": [
+        "施法炼丹",
+        "变个魔术",
+        "魔法"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "052ee67c7ddcbfc5481e7e418d0e273d7cd2543a19b0227bbe6caf1ab1e27120": {
+      "entry_id": "052ee67c7ddcbfc5481e7e418d0e273d7cd2543a19b0227bbe6caf1ab1e27120",
+      "content_sha256": "e5648351d208193abab3c25a8658bb919152ad47da1d387db54dd2a9e005eed8",
+      "relative_path": "memes/explain/060-裹着被子讲道理.gif",
+      "category": "explain",
+      "caption": "绫华的「舒适（茶·咖啡杯 说教）」表情，用来表达「裹着被子讲道理」（一本正经）。",
+      "caption_status": "done",
+      "tags": [
+        "一本正经",
+        "裹着被子讲道理",
+        "舒适（茶·咖啡杯 说教）"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "1cb5467e67fc3ceff4ff98554638782e1b831e682198a9978062d754d24909fb": {
+      "entry_id": "1cb5467e67fc3ceff4ff98554638782e1b831e682198a9978062d754d24909fb",
+      "content_sha256": "b2da046262e9b30d3f62d02c7bd57b593cc64af90122517cb9e15ffcdfc49c80",
+      "relative_path": "memes/explain/065-捧杯开讲.gif",
+      "category": "explain",
+      "caption": "绫华的「舒适（马克杯 说教）」表情，用来表达「捧杯开讲」（一本正经）。",
+      "caption_status": "done",
+      "tags": [
+        "一本正经",
+        "捧杯开讲",
+        "舒适（马克杯 说教）"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "8a3e14b932c721ffc1390538d7be6a0af306c6e7991834757930361a6805dde2": {
+      "entry_id": "8a3e14b932c721ffc1390538d7be6a0af306c6e7991834757930361a6805dde2",
+      "content_sha256": "0a8e7304b80e9cd9d1b82ce8433acf9e76af8d6f1e3ff8d45738fa63d5cc53cd",
+      "relative_path": "memes/explain/156-知识点来了.gif",
+      "category": "explain",
+      "caption": "绫华的「书呆子」表情，用来表达「知识点来了」（一本正经）。",
+      "caption_status": "done",
+      "tags": [
+        "一本正经",
+        "知识点来了",
+        "书呆子"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "58171202b6aac21b097efd2bfa1ee2e19e981bd727e7d9f4a3fd9d89a7680399": {
+      "entry_id": "58171202b6aac21b097efd2bfa1ee2e19e981bd727e7d9f4a3fd9d89a7680399",
+      "content_sha256": "ac006db81cedd255860d4487bc69cddf3ae017cd3471a06144571937eb63724a",
+      "relative_path": "memes/explain/157-理论上可行.gif",
+      "category": "explain",
+      "caption": "绫华的「书呆子」表情，用来表达「理论上可行」（一本正经）。",
+      "caption_status": "done",
+      "tags": [
+        "一本正经",
+        "理论上可行",
+        "书呆子"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "127b1ce710345a7ec976e8d6c16be11039b6e8f526d8926bed6d549866ad6f6f": {
+      "entry_id": "127b1ce710345a7ec976e8d6c16be11039b6e8f526d8926bed6d549866ad6f6f",
+      "content_sha256": "235849482d08407a2da2d2642dd44fe8f5e6a6f5d374cbf07ce3c7ef291f4b2a",
+      "relative_path": "memes/explain/158-越解释越绕.gif",
+      "category": "explain",
+      "caption": "绫华的「书呆子」表情，用来表达「越解释越绕」（一本正经）。",
+      "caption_status": "done",
+      "tags": [
+        "一本正经",
+        "越解释越绕",
+        "书呆子"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "9c5075c6a043ac36f7976b22f72ae0d5f84e1c1506f0ad463e6857ac740806f9": {
+      "entry_id": "9c5075c6a043ac36f7976b22f72ae0d5f84e1c1506f0ad463e6857ac740806f9",
+      "content_sha256": "9c0d1ef6fbc4703e9e447243d7459e0893374ed39c916988d9a5482ae1fd1948",
+      "relative_path": "memes/explain/177-听我说完.gif",
+      "category": "explain",
+      "caption": "绫华的「PNGTuber 说教」表情，用来表达「听我说完」（一本正经）。",
+      "caption_status": "done",
+      "tags": [
+        "一本正经",
+        "听我说完",
+        "PNGTuber 说教"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "1300696419bf647012863af532777f78673327302f9f32a4edff83f707b2b82b": {
+      "entry_id": "1300696419bf647012863af532777f78673327302f9f32a4edff83f707b2b82b",
+      "content_sha256": "fc135a18706f3494bb396761e4c2218dc9bf184726e8518c866bc87d8b8ab4c5",
+      "relative_path": "memes/cool/105-尽在掌握.gif",
+      "category": "cool",
+      "caption": "绫华的「折扇」表情，用来表达「尽在掌握」（潇洒出场）。",
+      "caption_status": "done",
+      "tags": [
+        "潇洒出场",
+        "尽在掌握",
+        "折扇"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "884328a37074abbe54f6cd3246844528bb9656431f40ef9d5e86a224d0dffa25": {
+      "entry_id": "884328a37074abbe54f6cd3246844528bb9656431f40ef9d5e86a224d0dffa25",
+      "content_sha256": "91748cd82e6007ce2c3f1f2ceb2526546ef85b32376b6431fdc1227acb98a22a",
+      "relative_path": "memes/cool/236-墨镜一戴.gif",
+      "category": "cool",
+      "caption": "绫华的「墨镜反光」表情，用来表达「墨镜一戴」（潇洒出场）。",
+      "caption_status": "done",
+      "tags": [
+        "潇洒出场",
+        "墨镜一戴",
+        "墨镜反光"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "308aa3619e354bc5ffcce68310245acc3bbb351059813db7af518dbca5868c7f": {
+      "entry_id": "308aa3619e354bc5ffcce68310245acc3bbb351059813db7af518dbca5868c7f",
+      "content_sha256": "0eb8b61140e75cf3d56eb4c8b68c816d542931163fdb0677513d3168157aa4ef",
+      "relative_path": "memes/cool/237-帅就完事了.gif",
+      "category": "cool",
+      "caption": "绫华的「墨镜循环」表情，用来表达「帅就完事了」（潇洒出场）。",
+      "caption_status": "done",
+      "tags": [
+        "潇洒出场",
+        "帅就完事了",
+        "墨镜循环"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "f9405e6a7d0adae02fd6c8f837a191cf2edd06939a37a28fbfa5cb06b6cca506": {
+      "entry_id": "f9405e6a7d0adae02fd6c8f837a191cf2edd06939a37a28fbfa5cb06b6cca506",
+      "content_sha256": "c3338172187752d83d9852a12beea6166634fc1794ae47d0104bfac4e8465abd",
+      "relative_path": "memes/cool/238-像素墨镜降临.gif",
+      "category": "cool",
+      "caption": "绫华的「像素墨镜反光」表情，用来表达「像素墨镜降临」（潇洒出场）。",
+      "caption_status": "done",
+      "tags": [
+        "潇洒出场",
+        "像素墨镜降临",
+        "像素墨镜反光"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "d4f71cc0606dc87c37af8ebbf6343e04cfdcb61169b2701e7ca1917db776ce03": {
+      "entry_id": "d4f71cc0606dc87c37af8ebbf6343e04cfdcb61169b2701e7ca1917db776ce03",
+      "content_sha256": "1965c66735436b0aa94ff6c6fbb2dc4441c56526b530b513f618fdebfe201b6a",
+      "relative_path": "memes/cool/239-摘下墨镜看清楚.gif",
+      "category": "cool",
+      "caption": "绫华的「摘掉墨镜」表情，用来表达「摘下墨镜看清楚」（潇洒出场）。",
+      "caption_status": "done",
+      "tags": [
+        "潇洒出场",
+        "摘下墨镜看清楚",
+        "摘掉墨镜"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "5930205a34a8b7aaa03fc911a15633b116ee0f1187c62c86290b853a0d6b9cda": {
+      "entry_id": "5930205a34a8b7aaa03fc911a15633b116ee0f1187c62c86290b853a0d6b9cda",
+      "content_sha256": "8f6d9f4a99f93460322627b656dfb2446e19941afa7cd376a937e7fe335c33db",
+      "relative_path": "memes/cool/086-上车出发.gif",
+      "category": "cool",
+      "caption": "绫华的「驾驶」表情，用来表达「上车出发」（潇洒出场）。",
+      "caption_status": "done",
+      "tags": [
+        "潇洒出场",
+        "上车出发",
+        "驾驶"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "46a75dfa11227ca4e53881a6a86cfac1fb482e70a4e5a73a8e951a39519f4949": {
+      "entry_id": "46a75dfa11227ca4e53881a6a86cfac1fb482e70a4e5a73a8e951a39519f4949",
+      "content_sha256": "918d52338e9ccf195bc8fc74f7c6a478be2235dc777bfe7e57387522a615adda",
+      "relative_path": "memes/music/073-一起摇起来.gif",
+      "category": "music",
+      "caption": "绫华的「跳舞」表情，用来表达「一起摇起来」（音乐唱跳）。",
+      "caption_status": "done",
+      "tags": [
+        "音乐唱跳",
+        "一起摇起来",
+        "跳舞"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "a709136ef24084a7bc78cd16f3783447e7bb01b3cc525f1fbc4b3807f903ef7e": {
+      "entry_id": "a709136ef24084a7bc78cd16f3783447e7bb01b3cc525f1fbc4b3807f903ef7e",
+      "content_sha256": "532efb32eeef8ebff7d1c14effb66abf8a83a18a3ccb5d4a19828051e751de83",
+      "relative_path": "memes/music/074-猫耳舞.gif",
+      "category": "music",
+      "caption": "绫华的「跳舞(Caramelldansen)」表情，用来表达「猫耳舞」（音乐唱跳）。",
+      "caption_status": "done",
+      "tags": [
+        "音乐唱跳",
+        "猫耳舞",
+        "跳舞(Caramelldansen)"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "b37444a19d071bc7ff7af16b4d0174f7ef3c562774e33bde265d456b03d3315a": {
+      "entry_id": "b37444a19d071bc7ff7af16b4d0174f7ef3c562774e33bde265d456b03d3315a",
+      "content_sha256": "d4b59252486c2de9aba526a42fed56a92a01995f1add0ee04bc35e1c27c190a1",
+      "relative_path": "memes/music/075-踩点开跳.gif",
+      "category": "music",
+      "caption": "绫华的「跳舞(Helltaker)」表情，用来表达「踩点开跳」（音乐唱跳）。",
+      "caption_status": "done",
+      "tags": [
+        "音乐唱跳",
+        "踩点开跳",
+        "跳舞(Helltaker)"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "caed2388974166edd7a682a64836c538895a44bbd34877e71340d63ebbeb302e": {
+      "entry_id": "caed2388974166edd7a682a64836c538895a44bbd34877e71340d63ebbeb302e",
+      "content_sha256": "7243ea5779b242007158ebc8322bb5e753cf2a92c06497975a48d8160b741ad3",
+      "relative_path": "memes/music/076-低压快乐舞.gif",
+      "category": "music",
+      "caption": "绫华的「跳舞(低皮质醇)」表情，用来表达「低压快乐舞」（音乐唱跳）。",
+      "caption_status": "done",
+      "tags": [
+        "音乐唱跳",
+        "低压快乐舞",
+        "跳舞(低皮质醇)"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "4655f4a42eb5d08ea75dd0887e01c5fff11abdc40e3a599c7a22097f090e034a": {
+      "entry_id": "4655f4a42eb5d08ea75dd0887e01c5fff11abdc40e3a599c7a22097f090e034a",
+      "content_sha256": "aa053626f599a7e7c9fe00057e896c10565a5f689f78d5e42892a6f72a4df810",
+      "relative_path": "memes/music/077-跳舞散散班味.gif",
+      "category": "music",
+      "caption": "绫华的「舞蹈(散味)」表情，用来表达「跳舞散散班味」（音乐唱跳）。",
+      "caption_status": "done",
+      "tags": [
+        "音乐唱跳",
+        "跳舞散散班味",
+        "舞蹈(散味)"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "24831abbd6a7b128833536bc0e8354f9c8c7cf7e404f0eafea30052344252da9": {
+      "entry_id": "24831abbd6a7b128833536bc0e8354f9c8c7cf7e404f0eafea30052344252da9",
+      "content_sha256": "947ddaba19bbde9ba605314bf51f3f7a17419274bc00ee1ef93d27316f5692fd",
+      "relative_path": "memes/music/119-吉他独奏.gif",
+      "category": "music",
+      "caption": "绫华的「吉他」表情，用来表达「吉他独奏」（音乐唱跳）。",
+      "caption_status": "done",
+      "tags": [
+        "音乐唱跳",
+        "吉他独奏",
+        "吉他"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "ec4568a2cd4595d391084980d7e614c692b367bbc3980e951a447b7b85ec0aa0": {
+      "entry_id": "ec4568a2cd4595d391084980d7e614c692b367bbc3980e951a447b7b85ec0aa0",
+      "content_sha256": "ab030d1d850ab47942c214d7f60d40479c02d21e18057dc8856ee68658532425",
+      "relative_path": "memes/music/150-单曲循环.gif",
+      "category": "music",
+      "caption": "绫华的「音乐」表情，用来表达「单曲循环」（音乐唱跳）。",
+      "caption_status": "done",
+      "tags": [
+        "音乐唱跳",
+        "单曲循环",
+        "音乐"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "b3e1c4af850850fbbfbfb72c18c4bed021d39d4e19adf00ae00d8c5ad2ee4391": {
+      "entry_id": "b3e1c4af850850fbbfbfb72c18c4bed021d39d4e19adf00ae00d8c5ad2ee4391",
+      "content_sha256": "9ec0a9ae8ba5b125036e30734316f7147d32835310e4d17e357d66157b896e1f",
+      "relative_path": "memes/music/151-沉浸听歌.gif",
+      "category": "music",
+      "caption": "绫华的「音乐」表情，用来表达「沉浸听歌」（音乐唱跳）。",
+      "caption_status": "done",
+      "tags": [
+        "音乐唱跳",
+        "沉浸听歌",
+        "音乐"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "ee4a75d823ae590c59e1f426a7c03b26d16f41ddfca8719637c6d7ce454ec073": {
+      "entry_id": "ee4a75d823ae590c59e1f426a7c03b26d16f41ddfca8719637c6d7ce454ec073",
+      "content_sha256": "bcfaaf7def1cd0574bc0fece61a94979407cf9bbe92c5b3ca0c69cf7ddd7bc8f",
+      "relative_path": "memes/music/152-跟着节奏走.gif",
+      "category": "music",
+      "caption": "绫华的「音乐」表情，用来表达「跟着节奏走」（音乐唱跳）。",
+      "caption_status": "done",
+      "tags": [
+        "音乐唱跳",
+        "跟着节奏走",
+        "音乐"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "cd6eff29c3fc541b4dfeed3f01f9e9593df3b768120a12aa3e8719152a72612e": {
+      "entry_id": "cd6eff29c3fc541b4dfeed3f01f9e9593df3b768120a12aa3e8719152a72612e",
+      "content_sha256": "ca55e52ad60dc8919380241c907af6d4fc8b554895869621f1fafbf298f8de6d",
+      "relative_path": "memes/music/218-开麦唱一首.gif",
+      "category": "music",
+      "caption": "绫华的「唱歌」表情，用来表达「开麦唱一首」（音乐唱跳）。",
+      "caption_status": "done",
+      "tags": [
+        "音乐唱跳",
+        "开麦唱一首",
+        "唱歌"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "1d6b9cd5def5bf2681998e40f0fc7f4abd3b3c792a2e5704da6c32110d048ffa": {
+      "entry_id": "1d6b9cd5def5bf2681998e40f0fc7f4abd3b3c792a2e5704da6c32110d048ffa",
+      "content_sha256": "30c6101699334cf249f87b7fc26c9665ad20bcde87267366c2dae5d502733929",
+      "relative_path": "memes/game/034-按下开始.gif",
+      "category": "game",
+      "caption": "绫华的「按钮」表情，用来表达「按下开始」（游戏开团）。",
+      "caption_status": "done",
+      "tags": [
+        "游戏开团",
+        "按下开始",
+        "按钮"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "3e50a2e84c0f0fe545f5ff52136439cfef8a2510a60be70fe4f1c595a08cc6bc": {
+      "entry_id": "3e50a2e84c0f0fe545f5ff52136439cfef8a2510a60be70fe4f1c595a08cc6bc",
+      "content_sha256": "9cabd300da93c32ec0f23d22fb55cb44eb67e0adc5650a3d41bed6f8cc1f7c5a",
+      "relative_path": "memes/game/035-一键启动.gif",
+      "category": "game",
+      "caption": "绫华的「按钮 (拍击)」表情，用来表达「一键启动」（游戏开团）。",
+      "caption_status": "done",
+      "tags": [
+        "游戏开团",
+        "一键启动",
+        "按钮 (拍击)"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "5976a06edc0b66c2837ced098b47a8516a69291e53fa1b90f681941e353304d6": {
+      "entry_id": "5976a06edc0b66c2837ced098b47a8516a69291e53fa1b90f681941e353304d6",
+      "content_sha256": "aa78efd31e40879f71dd32409580ab9aae9420cbcf068f7ee018ebcd806c5615",
+      "relative_path": "memes/game/106-开黑吗.gif",
+      "category": "game",
+      "caption": "绫华的「打游戏」表情，用来表达「开黑吗」（游戏开团）。",
+      "caption_status": "done",
+      "tags": [
+        "游戏开团",
+        "开黑吗",
+        "打游戏"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "1d67cc01debee8e4bec02aa8c3f898ecfd28f1dcdff3133554e4fc7fcf379fce": {
+      "entry_id": "1d67cc01debee8e4bec02aa8c3f898ecfd28f1dcdff3133554e4fc7fcf379fce",
+      "content_sha256": "eca3e3a6b2caddf09de250498c1b06fac0efd9e4c513c7345ff41ac405cf47e4",
+      "relative_path": "memes/game/197-组团串门.gif",
+      "category": "game",
+      "caption": "绫华的「Raid」表情，用来表达「组团串门」（游戏开团）。",
+      "caption_status": "done",
+      "tags": [
+        "游戏开团",
+        "组团串门",
+        "Raid"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "d9261abe83fa447b36acdaf102d38ed9479efd6042094d486b058b492d7abbca": {
+      "entry_id": "d9261abe83fa447b36acdaf102d38ed9479efd6042094d486b058b492d7abbca",
+      "content_sha256": "02a12b315ffcb01cf357634f45934014c998010024f33b52532774894d71a7f6",
+      "relative_path": "memes/game/198-全军出击.gif",
+      "category": "game",
+      "caption": "绫华的「Raid」表情，用来表达「全军出击」（游戏开团）。",
+      "caption_status": "done",
+      "tags": [
+        "游戏开团",
+        "全军出击",
+        "Raid"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "398586c1ab251324d1bff42598e6d8073db68652ca68dc1dc48ae33b94ed25d2": {
+      "entry_id": "398586c1ab251324d1bff42598e6d8073db68652ca68dc1dc48ae33b94ed25d2",
+      "content_sha256": "8a32362a9083571f04e77a5a8c18259d1ada312ed3e5bf9f5d0bd68e56504572",
+      "relative_path": "memes/play/016-略略略.gif",
+      "category": "play",
+      "caption": "绫华的「吐舌」表情，用来表达「略略略」（调皮整活）。",
+      "caption_status": "done",
+      "tags": [
+        "调皮整活",
+        "略略略",
+        "吐舌",
+        "玩梗"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "eca71db63431d1aa42166e4401797e81016dd9adba72848db638e743ccc599f2": {
+      "entry_id": "eca71db63431d1aa42166e4401797e81016dd9adba72848db638e743ccc599f2",
+      "content_sha256": "27b58662e8ea1e4bc57bef36aff1cd5eb77ea632669e39a8bc00134ac48c3cc3",
+      "relative_path": "memes/play/017-吐舌装傻.gif",
+      "category": "play",
+      "caption": "绫华的「吐舌」表情，用来表达「吐舌装傻」（调皮整活）。",
+      "caption_status": "done",
+      "tags": [
+        "调皮整活",
+        "吐舌装傻",
+        "吐舌",
+        "玩梗"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "907070bf39ba408a5b8c5a78160c8c622b4ffefb2ecaa6c1d01459cc0237d6df": {
+      "entry_id": "907070bf39ba408a5b8c5a78160c8c622b4ffefb2ecaa6c1d01459cc0237d6df",
+      "content_sha256": "a1d7e5c2ed7fe7bc3665cb9e32584e04b3d57cf4b1ca3d3a55c1ef7eb0cf542b",
+      "relative_path": "memes/play/018-皮一下.gif",
+      "category": "play",
+      "caption": "绫华的「吐舌」表情，用来表达「皮一下」（调皮整活）。",
+      "caption_status": "done",
+      "tags": [
+        "调皮整活",
+        "皮一下",
+        "吐舌",
+        "玩梗"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "3b252390befcb8abc3f96685c9cb89e93753686454ab282200f35503d82a3971": {
+      "entry_id": "3b252390befcb8abc3f96685c9cb89e93753686454ab282200f35503d82a3971",
+      "content_sha256": "c0059f91ea007e0c1a27ec43e7d93051491760cdedacc4286641d67fc5c79972",
+      "relative_path": "memes/play/019-就逗你玩.gif",
+      "category": "play",
+      "caption": "绫华的「吐舌」表情，用来表达「就逗你玩」（调皮整活）。",
+      "caption_status": "done",
+      "tags": [
+        "调皮整活",
+        "就逗你玩",
+        "吐舌",
+        "玩梗"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "50bd06ddcd18136a97df1c55e04d36bfda66cdd3f497c717208d2b2974a2262d": {
+      "entry_id": "50bd06ddcd18136a97df1c55e04d36bfda66cdd3f497c717208d2b2974a2262d",
+      "content_sha256": "d2288e0bd5063fb38e25e16ba0f2959d7bf4ec90cba17222361219d8e1a3e8d1",
+      "relative_path": "memes/play/056-可乐摇匀了给你.gif",
+      "category": "play",
+      "caption": "绫华的「摇可乐」表情，用来表达「可乐摇匀了给你」（调皮整活）。",
+      "caption_status": "done",
+      "tags": [
+        "调皮整活",
+        "可乐摇匀了给你",
+        "摇可乐",
+        "斗图"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "7a43b06ac73293f4eae844f81b0e5a294ebd1ec407e7faa51ba870cb2a0577d5": {
+      "entry_id": "7a43b06ac73293f4eae844f81b0e5a294ebd1ec407e7faa51ba870cb2a0577d5",
+      "content_sha256": "bd8a6519fdbca0927a2253e76bc7e5c5bc0e8b25580ada3b15cdc81fdeeb255f",
+      "relative_path": "memes/play/133-舔一口.gif",
+      "category": "play",
+      "caption": "绫华的「舔舔」表情，用来表达「舔一口」（调皮整活）。",
+      "caption_status": "done",
+      "tags": [
+        "调皮整活",
+        "舔一口",
+        "舔舔",
+        "亲昵"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "2b9bcb07d38310b917c42067d46c096c32a71e6aeb852422040b364637584272": {
+      "entry_id": "2b9bcb07d38310b917c42067d46c096c32a71e6aeb852422040b364637584272",
+      "content_sha256": "abd9263f542d9794572a8bb047a3bf7415ceb09e1d2e861cfe6cf02d7fa409bc",
+      "relative_path": "memes/play/272-给你一个wink.gif",
+      "category": "play",
+      "caption": "绫华的「眨眼」表情，用来表达「给你一个wink」（调皮整活）。",
+      "caption_status": "done",
+      "tags": [
+        "调皮整活",
+        "给你一个wink",
+        "眨眼",
+        "玩梗"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "f765a0f44b8ffba1ea143db986e050668ad718c6decd2731e53cd608b380bd0f": {
+      "entry_id": "f765a0f44b8ffba1ea143db986e050668ad718c6decd2731e53cd608b380bd0f",
+      "content_sha256": "531a726425a8e192150b4bbb7304201d4e280d8746a4af4597f84a77498ebe84",
+      "relative_path": "memes/play/183-啪嗒啪嗒.gif",
+      "category": "play",
+      "caption": "绫华的「Popcat 帧」表情，用来表达「啪嗒啪嗒」（调皮整活）。",
+      "caption_status": "done",
+      "tags": [
+        "调皮整活",
+        "啪嗒啪嗒",
+        "Popcat 帧",
+        "玩梗"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "d0fe0baa1500f1e9af0d65a181c58ae77d4c9f44669219b166d9e87447939774": {
+      "entry_id": "d0fe0baa1500f1e9af0d65a181c58ae77d4c9f44669219b166d9e87447939774",
+      "content_sha256": "be1eebe6c16229f9a172464a9fa7b27e87d7cd54ea1c2558e1c8f0cda759066e",
+      "relative_path": "memes/play/184-张嘴接梗.gif",
+      "category": "play",
+      "caption": "绫华的「Popcat 平滑」表情，用来表达「张嘴接梗」（调皮整活）。",
+      "caption_status": "done",
+      "tags": [
+        "调皮整活",
+        "张嘴接梗",
+        "Popcat 平滑",
+        "玩梗"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "31924471f4b909033d72d72e61495660ea741fd2f78411c2a0c720d77b5051e9": {
+      "entry_id": "31924471f4b909033d72d72e61495660ea741fd2f78411c2a0c720d77b5051e9",
+      "content_sha256": "17f6235ce28f5086c2622e74685690802f3069e5b753b8451e43058e58d3992e",
+      "relative_path": "memes/play/219-六七摇起来.gif",
+      "category": "play",
+      "caption": "绫华的「六七」表情，用来表达「六七摇起来」（调皮整活）。",
+      "caption_status": "done",
+      "tags": [
+        "调皮整活",
+        "六七摇起来",
+        "六七",
+        "玩梗",
+        "67"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "313bc9ae76f393bded5a4313848ecda6c2620137a24781db25d0edfc539cb17a": {
+      "entry_id": "313bc9ae76f393bded5a4313848ecda6c2620137a24781db25d0edfc539cb17a",
+      "content_sha256": "bf743ada262df9a33bf4309933b2cf2d5292e09f17ee98cfe6788699cfbd63e0",
+      "relative_path": "memes/play/220-六七给我整不会了.gif",
+      "category": "play",
+      "caption": "绫华的「六七(呆)」表情，用来表达「六七给我整不会了」（调皮整活）。",
+      "caption_status": "done",
+      "tags": [
+        "调皮整活",
+        "六七给我整不会了",
+        "六七(呆)",
+        "玩梗",
+        "67"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "db1634b8985a7149b58740743e5509566cb7b7387c842e022ed56aec467ab729": {
+      "entry_id": "db1634b8985a7149b58740743e5509566cb7b7387c842e022ed56aec467ab729",
+      "content_sha256": "c824d3350dc2ce330cf4d953881a66f5775bd3be63383247aaa14af3f2826692",
+      "relative_path": "memes/reply/205-保证完成任务.gif",
+      "category": "reply",
+      "caption": "绫华的「敬礼（活力）」表情，用来表达「保证完成任务」（收到领命）。",
+      "caption_status": "done",
+      "tags": [
+        "收到领命",
+        "保证完成任务",
+        "敬礼（活力）"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "b8f94a3c4c10df2e3dd99634d67442a818a54f23bb4b37e7145e48d96e07cafd": {
+      "entry_id": "b8f94a3c4c10df2e3dd99634d67442a818a54f23bb4b37e7145e48d96e07cafd",
+      "content_sha256": "05e5b9761aaf195798926e79663859cc585ad4aa4c71ac1b8c9e3de5a18c38e2",
+      "relative_path": "memes/reply/206-收到长官.gif",
+      "category": "reply",
+      "caption": "绫华的「敬礼（严肃）」表情，用来表达「收到长官」（收到领命）。",
+      "caption_status": "done",
+      "tags": [
+        "收到领命",
+        "收到长官",
+        "敬礼（严肃）"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "bc0312b990d9ec6446e66b49353edae20f633b04213daebca89e066e653551af": {
+      "entry_id": "bc0312b990d9ec6446e66b49353edae20f633b04213daebca89e066e653551af",
+      "content_sha256": "369127eebc3aeb3f547ac16bc923cf5c3c4e3db6de704b8f0c43740ba447ac24",
+      "relative_path": "memes/reply/207-向大佬致敬.gif",
+      "category": "reply",
+      "caption": "绫华的「敬礼（慢速）」表情，用来表达「向大佬致敬」（收到领命）。",
+      "caption_status": "done",
+      "tags": [
+        "收到领命",
+        "向大佬致敬",
+        "敬礼（慢速）"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "da269548e6ee0185467171095b4d177ea5a91a0b7d385441ce8b47e41ebe9a0e": {
+      "entry_id": "da269548e6ee0185467171095b4d177ea5a91a0b7d385441ce8b47e41ebe9a0e",
+      "content_sha256": "baca9f32a8752c4b5d5fe4d43a535203d260ce298690da730db8bbe8c0597f96",
+      "relative_path": "memes/drained/011-充会儿电.gif",
+      "category": "drained",
+      "caption": "绫华的「电池(充电)」表情，用来表达「充会儿电」（精力耗尽）。",
+      "caption_status": "done",
+      "tags": [
+        "精力耗尽",
+        "充会儿电",
+        "电池(充电)"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "b0426bd8b3677a4ef3258f5f4bfd21b12379422c174ea35d6e5c55a25e3b1719": {
+      "entry_id": "b0426bd8b3677a4ef3258f5f4bfd21b12379422c174ea35d6e5c55a25e3b1719",
+      "content_sha256": "ae63d23ad0e0ab64ef9802697d8b54b6e44c0ca2359f2138ecee0271c61d36b0",
+      "relative_path": "memes/drained/012-电量告急.gif",
+      "category": "drained",
+      "caption": "绫华的「电池(低电位)」表情，用来表达「电量告急」（精力耗尽）。",
+      "caption_status": "done",
+      "tags": [
+        "精力耗尽",
+        "电量告急",
+        "电池(低电位)"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "0585242ef1aee58a39aa62a9c266effebbbb8effb683427b9c56d946819e0482": {
+      "entry_id": "0585242ef1aee58a39aa62a9c266effebbbb8effb683427b9c56d946819e0482",
+      "content_sha256": "d0ce9643a35d82889656355c518cacf707b5d40bb66c4be4ced29f64bc334964",
+      "relative_path": "memes/drained/057-给自己吸口氧.gif",
+      "category": "drained",
+      "caption": "绫华的「自我安慰」表情，用来表达「给自己吸口氧」（精力耗尽）。",
+      "caption_status": "done",
+      "tags": [
+        "精力耗尽",
+        "给自己吸口氧",
+        "自我安慰"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "f85d20e2ac9b852a7ac83f687d8133e2188857c7c3a0417917bae9aa0aedbda0": {
+      "entry_id": "f85d20e2ac9b852a7ac83f687d8133e2188857c7c3a0417917bae9aa0aedbda0",
+      "content_sha256": "981e14cd2ac1695579a6274affe96c8047f927a00bf8fb2ff2ce7f789d35b55e",
+      "relative_path": "memes/drained/078-我倒下了.gif",
+      "category": "drained",
+      "caption": "绫华的「死亡」表情，用来表达「我倒下了」（精力耗尽）。",
+      "caption_status": "done",
+      "tags": [
+        "精力耗尽",
+        "我倒下了",
+        "死亡"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "5f228d765bd2cd16ae02f1f5a9bd5a6c94855f0252ff3d3f49e8e74e96723278": {
+      "entry_id": "5f228d765bd2cd16ae02f1f5a9bd5a6c94855f0252ff3d3f49e8e74e96723278",
+      "content_sha256": "59bc9e80717d5cf405b65756b0f038ac67e1fc94404e9bcce24ffb4c980f3cce",
+      "relative_path": "memes/smell/231-喷点清新剂.gif",
+      "category": "smell",
+      "caption": "绫华的「喷剂」表情，用来表达「喷点清新剂」（掩鼻嫌弃）。",
+      "caption_status": "done",
+      "tags": [
+        "掩鼻嫌弃",
+        "喷点清新剂",
+        "喷剂",
+        "这很难评"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "6def62dfd1ea071dd382b99cbf0b4881e178502149ad5aef55f323ac4154559b": {
+      "entry_id": "6def62dfd1ea071dd382b99cbf0b4881e178502149ad5aef55f323ac4154559b",
+      "content_sha256": "c4e8476a8b56d86af636f909feaf149955e452c43ad6cc0bd058a8252a886561",
+      "relative_path": "memes/smell/232-什么味儿.gif",
+      "category": "smell",
+      "caption": "绫华的「难闻」表情，用来表达「什么味儿」（掩鼻嫌弃）。",
+      "caption_status": "done",
+      "tags": [
+        "掩鼻嫌弃",
+        "什么味儿",
+        "难闻",
+        "这很难评"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    },
+    "f3ab21d7834e3f1eb2fd45d9fa3060c26caac5eb6b7180c468d054a05580e5d0": {
+      "entry_id": "f3ab21d7834e3f1eb2fd45d9fa3060c26caac5eb6b7180c468d054a05580e5d0",
+      "content_sha256": "c6ceaa34ac3c8036dada82d5fed712c6beb0d09782f728e3ce72263e40e86118",
+      "relative_path": "memes/smell/233-嫌弃地捂鼻.gif",
+      "category": "smell",
+      "caption": "绫华的「难闻」表情，用来表达「嫌弃地捂鼻」（掩鼻嫌弃）。",
+      "caption_status": "done",
+      "tags": [
+        "掩鼻嫌弃",
+        "嫌弃地捂鼻",
+        "难闻",
+        "这很难评"
+      ],
+      "provenance": "AI-assisted Chinese curation"
+    }
+  }
+}
